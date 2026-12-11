@@ -2,6 +2,10 @@
 
 **Turn a review idea into a plan others can inspect, and record the details of each search.**
 
+[View a sample plan](examples/sample-plan.md) · [Run the planner](#quick-start) · [Inspect a search record](examples/search-record.json)
+
+The sample asks how food insecurity relates to college students’ academic outcomes. Follow the question through a draft PubMed search and see why a matching keyword still leaves the example abstract marked **Needs human review**.
+
 ## Why this project
 
 Review Compass supports question framing in [From biological measurements to better experiments](https://github.com/TheThunda01/TheThunda01/blob/main/PROJECT_GUIDE.md). It helps make a proposed evidence review inspectable before its conclusions inform later research questions. The portfolio’s modeling studies then explore separate questions about what measurements can support.
@@ -129,6 +133,8 @@ The 2025 ASReview citation concerns version 2; its current repository advertises
 
 The static app does not send entered text to a server. When served from `localhost` or `127.0.0.1` (or opened as a local file if the browser permits storage), the planner may save project text, record text, and notes in browser local storage so they survive a reload. On other hosts, those fields use tab memory. Exports contain your entered information, so inspect them before sharing. The manual audit and flow inputs use in-memory state.
 
-This repository began with Microsoft's JavaScript portfolio template. The original instructions are preserved in [`TEMPLATE_ORIGIN.md`](TEMPLATE_ORIGIN.md), and the unused root `src/` directory remains as historical template material. Its React/Parcel dependency and deployment configuration is available in Git history; it is no longer installed by the active root package. The inherited MIT license and attribution are retained. The Spanish and Portuguese files under `translations/` belong to that template and are not translations of Review Compass. The [support guide](SUPPORT.md) and pull-request template describe this project; the [conduct notice](CODE_OF_CONDUCT.md) identifies the upstream policy as historical context. Use this repository’s issue tracker for reproducible non-sensitive project bugs and the [security policy](SECURITY.md) to report suspected vulnerabilities privately; do not post private records or credentials. No source code was copied from PRISMA-S or ASReview.
+Review Compass began with Microsoft's JavaScript portfolio template. The [template history](TEMPLATE_ORIGIN.md) links to the original React example and tutorials. The [MIT license and copyright notice](LICENSE) remain in this repository. No source code was copied from PRISMA-S or ASReview.
+
+See [support](SUPPORT.md) for questions and bug reports, the [security policy](SECURITY.md) for private vulnerability reports, and the [conduct notice](CODE_OF_CONDUCT.md) for context on the upstream policy.
 
 The [rapid practice review](docs/literature-review.md) records the sources behind the new search handoff format. Its fields were written for this project; no third-party search or screening code was copied.

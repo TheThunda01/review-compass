@@ -1,5 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import {
   defaultProject, restoreRecordText, matchesLiteralTerm, screenRecord, buildExportMarkdown,
   buildCommonGapChecks, buildProtocolSnapshot, projectFieldSummary,
@@ -88,6 +89,12 @@ test('regex characters in user terms remain literal', () => {
 test('whitespace variation in phrases matches without stemming or synonym inference', () => {
   assert.equal(matchesLiteralTerm('food\n  insecurity', 'food insecurity'), true);
   assert.equal(matchesLiteralTerm('food insecure students', 'food insecurity'), false);
+});
+
+test('the README sample matches a fresh export of the starter project', () => {
+  const sample = readFileSync(new URL('../examples/sample-plan.md', import.meta.url), 'utf8');
+  const markdown = buildExportMarkdown(defaultProject, 'pubmed', restoreRecordText());
+  assert.equal(sample.replaceAll('\r\n', '\n'), markdown);
 });
 
 test('exports contain the pending status and no automated decision or confidence field', () => {
