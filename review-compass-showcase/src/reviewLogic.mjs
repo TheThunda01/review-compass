@@ -99,6 +99,11 @@ export const defaultProject = Object.freeze({
   teamPlan: "Two reviewers screen titles and abstracts independently, resolve conflicts through discussion, and ask a mentor or librarian to review the final search."
 });
 
+export function restoreRecordText(savedText) {
+  // An empty string means the reviewer explicitly cleared the record.
+  return savedText ?? "A cross-sectional survey of college students examined food insecurity, grade point average, retention concerns, and symptoms of anxiety during the academic year.";
+}
+
 export function normalizeText(value) {
   return String(value ?? "").replace(/\s+/g, " ").trim();
 }

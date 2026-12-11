@@ -14,6 +14,7 @@ import {
   buildExtractionRows,
   projectFieldSummary,
   defaultProject,
+  restoreRecordText,
   getDatabase,
   getFramework,
   getReviewTypeMatrix,
@@ -57,9 +58,7 @@ const state = {
   project: loadProject(),
   databaseKey: "pubmed",
   notes: readStorage(NOTES_KEY) || "",
-  recordText:
-    readStorage(RECORD_KEY) ||
-    "A cross-sectional survey of college students examined food insecurity, grade point average, retention concerns, and symptoms of anxiety during the academic year."
+  recordText: restoreRecordText(readStorage(RECORD_KEY))
 };
 
 populateReviewTypes();
@@ -112,8 +111,7 @@ document.querySelector(".tab-list").addEventListener("keydown", (event) => {
 document.querySelector("#reset-button").addEventListener("click", () => {
   state.project = { ...defaultProject };
   state.notes = "";
-  state.recordText =
-    "A cross-sectional survey of college students examined food insecurity, grade point average, retention concerns, and symptoms of anxiety during the academic year.";
+  state.recordText = restoreRecordText();
   hydrateForm();
   saveProject();
   writeStorage(NOTES_KEY, state.notes);

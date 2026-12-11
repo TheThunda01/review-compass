@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {
-  defaultProject, matchesLiteralTerm, screenRecord, buildExportMarkdown,
+  defaultProject, restoreRecordText, matchesLiteralTerm, screenRecord, buildExportMarkdown,
   buildCommonGapChecks, buildProtocolSnapshot, projectFieldSummary,
   buildReadinessGuidance, buildSearchString
 } from '../review-compass-showcase/src/reviewLogic.mjs';
@@ -26,6 +26,18 @@ test('empty text remains unassessed', () => {
   assert.equal(result.inputStatus, 'No text supplied');
   assert.deepEqual(result.matchedTerms, []);
   assert.deepEqual(result.matchedExclusions, []);
+});
+
+test('a cleared screening record stays blank on reload and in the export', () => {
+  assert.match(restoreRecordText(null), /college students/);
+  assert.equal(restoreRecordText(), restoreRecordText(null));
+  assert.equal(restoreRecordText('My abstract'), 'My abstract');
+
+  const restored = restoreRecordText('');
+  assert.equal(restored, '');
+  const markdown = buildExportMarkdown(defaultProject, 'pubmed', restored);
+  assert.match(markdown, /Input: No text supplied/);
+  assert.doesNotMatch(markdown, /keywords present/i);
 });
 
 test('off-topic text cannot be automatically excluded', () => {
