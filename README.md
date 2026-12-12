@@ -1,6 +1,6 @@
 # Review Compass
 
-**Turn a review idea into a plan others can inspect, and record the details of each search.**
+**Plan an evidence review, test the screening counts and export the draft for discussion.**
 
 [View a sample plan](examples/sample-plan.md) · [Run the planner](#quick-start) · [Inspect a search record](examples/search-record.json)
 
@@ -8,15 +8,15 @@ The sample asks how food insecurity relates to college students’ academic outc
 
 ## Why this project
 
-Review Compass supports question framing in [From biological measurements to better experiments](https://github.com/TheThunda01/TheThunda01/blob/main/PROJECT_GUIDE.md). It helps make a proposed evidence review inspectable before its conclusions inform later research questions. The portfolio’s modeling studies then explore separate questions about what measurements can support.
+The same study may appear in more than one report. In the [worked example](review-compass-showcase/src/flowModel.mjs), 144 records lead to 126 screened records, 44 reports sought, 40 assessed and 19 remaining. To count studies, link reports about the same study first. See [Cochrane Handbook, chapter 5](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-05) and the [PRISMA 2020 flow diagrams](https://www.prisma-statement.org/prisma-2020-flow-diagram).
 
-Review Compass helps you prepare a review plan to discuss with a librarian, mentor, or research team. It organizes your question, eligibility rules, search terms, extraction fields, and reporting notes so others can examine your decisions. Researchers still judge the methods and evidence. Start with the [background and themes](docs/project-context.md) or [evidence-review concepts](docs/biology-and-concepts.md).
+The [background](docs/project-context.md) and [review concepts](docs/biology-and-concepts.md) explain what to discuss with a librarian or the review team.
 
 ## What it does
 
-An evidence review brings sources together to answer a question; eligibility rules say which sources belong. The working app in [`review-compass-showcase/`](review-compass-showcase/) provides a planner, educational method pages, a manual search checklist, a record-count calculator, and a Markdown export. It runs in your browser using HyperText Markup Language (HTML), Cascading Style Sheets (CSS), and JavaScript. It does not run a model, call an inference service, or search a database.
+The [browser planner](review-compass-showcase/) organizes a question, eligibility criteria, draft searches and extraction fields. It highlights literal keywords and checks the arithmetic of a simplified screening flow. The reviewer decides whether a record qualifies.
 
-The command-line interface (CLI) runs in a terminal. It checks query structure and creates a portable **operator-reported search record**: the exact query, input-file fingerprints, and the database, platform, date, limits, and result count you supply. It preserves draft status and records unknown counts as `null`. It does not verify the reported count.
+The [command-line tools](tools/) check the query structure and preserve the exact text, file fingerprints and search details supplied by the operator. A draft keeps an unknown result count as `null`. Neither tool executes a database search or verifies a reported count.
 
 ## Quick start
 
@@ -29,9 +29,10 @@ python -m http.server 8000 --bind 127.0.0.1 --directory review-compass-showcase
 Open <http://127.0.0.1:8000/> and choose **Open the planner**. No Node dependencies need to be installed to use the app.
 
 1. Enter your review question components and draft eligibility rules.
-2. Inspect the generated search draft and the method prompts. Test and revise the search in the actual database; a generated string is not a verified search strategy.
-3. In **Screen**, paste a title and abstract to inspect literal keyword signals. Every record remains **Needs human review**, including empty text and records with potential exclusion cues.
-4. Use **Export** to save the current draft and keyword notes as Markdown. It does not record an automated inclusion decision.
+2. Inspect the generated search draft and the method prompts. Test the draft against known records in the actual database.
+3. Open **Flow**. Change reports excluded from 21 to 41. Only 40 were assessed, so the chart gives way to a warning. Set the field back to 21 to restore the chart.
+4. In **Screen**, paste a title and abstract to inspect literal keyword signals. Every record remains **Needs human review**, including empty text and records with potential exclusion cues.
+5. Use **Export** to save the current draft and keyword notes as Markdown. It does not record an automated inclusion decision.
 
 Create an example search record with Node.js 22 or later:
 

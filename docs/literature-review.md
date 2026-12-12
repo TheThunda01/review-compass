@@ -52,7 +52,7 @@ Immediate linkage completes the earlier small revision feature. Traversing a ful
 
 ## Limits of this review
 
-This review used one bibliographic database, English terms, two first-result pages, purposive selection, and one reviewer with AI assistance. It was not preregistered or independently screened. Abstract-only and partial-full-text access limit appraisal. Search totals overlap conceptually and are not a count of all relevant publications. No findings from a particular research sample are presented as Review Compass performance.
+This review used one bibliographic database, English terms, two first-result pages, purposive selection, and a single screening pass. It was not preregistered or independently screened. Abstract-only and partial-full-text access limit appraisal. Search totals overlap conceptually and are not a count of all relevant publications. No findings from a particular research sample are presented as Review Compass performance.
 
 The increment screened four abstracts and one targeted technical definition. It did not assess every versioning system, test authenticated provenance, or evaluate search quality. It extends the first bounded review without changing its original search log or implying elapsed-time evidence.
 

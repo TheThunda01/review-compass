@@ -65,6 +65,17 @@ populateReviewTypes();
 hydrateForm();
 render();
 
+function openLinkedTab() {
+  const tab = document.getElementById(window.location.hash.slice(1));
+  if (!tab?.matches('[role="tab"][data-tab]')) return;
+  activateTab(tab.dataset.tab);
+  tab.focus({ preventScroll: true });
+  tab.scrollIntoView({ block: "center" });
+}
+
+openLinkedTab();
+window.addEventListener("hashchange", openLinkedTab);
+
 form.addEventListener("input", () => {
   state.project = readForm();
   saveProject();
@@ -253,7 +264,7 @@ function renderGuide() {
         <p class="surface-label">Comparison table</p>
         <h4 id="matrix-title">Review type quick match</h4>
       </div>
-      <div class="table-wrap guide-table">
+      <div class="table-wrap guide-table" role="region" aria-labelledby="matrix-title" tabindex="0">
         <table>
           <thead>
             <tr>

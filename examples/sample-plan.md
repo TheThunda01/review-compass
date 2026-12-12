@@ -84,4 +84,4 @@ Signals and limitations:
 No student notes were added yet.
 
 ## Project Description
-Review Compass is a student-friendly app that helps students plan evidence reviews, from systematic and scoping reviews to rapid, umbrella, mapping, qualitative, mixed-methods, integrative, narrative, realist, and meta-analysis projects. It turns a rough topic into a review-type guide, structured question, search drafts, keyword triage for human review, extraction fields, gap checks, project notes, and a reporting checklist. Its prompts draw on reporting and review-method guidance; it does not certify compliance or perform a systematic review.
+Review Compass organizes an evidence review question, eligibility criteria, draft searches and extraction fields. Reviewers still need to test the searches and judge each record against the criteria.

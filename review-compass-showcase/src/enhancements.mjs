@@ -171,14 +171,16 @@ function renderFlow() {
   flowOutput.innerHTML = `
     <figure class="flow-figure">
       <figcaption>
-        <h4>How many records made it through screening?</h4>
+        <h4>From records to reports</h4>
         <p>Each bar uses the same scale, starting with ${flow.recordsIdentified.toLocaleString("en-US")} records. The final three stages count reports.</p>
       </figcaption>
       <ol class="flow-stages">
         ${flow.steps.map(step => `
           <li>
             <div><strong>${escapeHtml(step.label)}</strong><b>${step.value.toLocaleString("en-US")}</b></div>
-            <div class="flow-track" aria-hidden="true"><i style="width:${100 * step.value / flow.recordsIdentified}%"></i></div>
+            <svg class="flow-track" viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true">
+              <rect width="${100 * step.value / flow.recordsIdentified}" height="10"></rect>
+            </svg>
             <p>${escapeHtml(step.detail)}</p>
           </li>`).join("")}
       </ol>

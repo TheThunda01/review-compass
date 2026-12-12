@@ -3,3 +3,21 @@
 /* Keyword triage and planning prompts: no inferred readiness meters. */
 .gap-row .gap-action p{font-size:.86rem;color:var(--muted);line-height:1.45}
 .decision-badge.review{background:var(--gold-soft);color:#624806}
+
+/* Keep small labels and controls legible on their tinted backgrounds. */
+.gap-score.watch { color: #765408; }
+.gap-score.needs { color: #9c3333; }
+.primary-button, .primary-link {
+  background: #aa3a37;
+  border-color: #aa3a37;
+  color: white;
+  box-shadow: 0 3px 0 #802a27;
+}
+.primary-button:is(:hover, :focus-visible), .primary-link:is(:hover, :focus-visible) {
+  color: white;
+  background: #842c28;
+}
+.guide-table:focus-visible, .tab:focus-visible, .primary-button:focus-visible {
+  outline: 3px solid #175589;
+  outline-offset: 2px;
+}

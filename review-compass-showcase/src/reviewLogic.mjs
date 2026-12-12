@@ -383,14 +383,14 @@ export function screenRecord(recordText, project) {
 
 export function buildSubmissionCopy(project) {
   const description =
-    "Review Compass is a student-friendly app that helps students plan evidence reviews, from systematic and scoping reviews to rapid, umbrella, mapping, qualitative, mixed-methods, integrative, narrative, realist, and meta-analysis projects. It turns a rough topic into a review-type guide, structured question, search drafts, keyword triage for human review, extraction fields, gap checks, project notes, and a reporting checklist. Its prompts draw on reporting and review-method guidance; it does not certify compliance or perform a systematic review.";
+    "Review Compass organizes an evidence review question, eligibility criteria, draft searches and extraction fields. Reviewers still need to test the searches and judge each record against the criteria.";
   const sources = getSourceList(project);
   return {
     title: "Review Compass",
-    link: "https://raw.githack.com/TheThunda01/review-compass/main/review-compass-showcase/index.html",
+    link: "https://github.com/TheThunda01/review-compass#quick-start",
     description,
-    impact: `For the sample topic, the app produces this working question: ${buildQuestion(project)}`,
-    tools: "AI-supported planning and testing, browser-based JavaScript, and published evidence-synthesis reporting guidance.",
+    impact: `Working question — ${buildQuestion(project)}`,
+    tools: "Browser-based JavaScript, a search checklist and a screening flow calculator.",
     sources: sources.length ? `The current source plan includes ${sources.join(", ")}.` : "The source plan should name the databases and supplementary sources before submission."
   };
 }
