@@ -104,12 +104,13 @@ The optional revision block links a record to the previous version through its r
 
 ### Static application and development tools
 
-The application is the existing HTML, CSS, and JavaScript in
-`review-compass-showcase/`. Serve those files with the Python command in the quick
-start; no bundling, npm dependency installation, or build step is required.
-The root npm package is a dependency-free test entry point, so `npm test` is an
-alternative to the Node command below. The dev container runs the tests and leaves
-starting the local server to you.
+The [planner](review-compass-showcase/) runs directly from HTML, CSS and JavaScript.
+Use the [quick start](#quick-start) to serve it locally. The [development container](.devcontainer/devcontainer.json)
+runs `npm test` when it starts for the first time. Start the Python server separately when you want to use the planner.
+
+The [package manifest](package.json) defines a test command with no npm dependencies.
+The [lockfile](package-lock.json) contains only this project. You can run the tests
+without installing packages. With npm available, `npm test` runs the same command shown below.
 
 ### Run the tests
 
