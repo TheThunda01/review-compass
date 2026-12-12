@@ -1,10 +1,10 @@
 {
-  "review_date": "2026-10-20",
-  "scope": "Authored active documentation and UI; substantive sources in retained dated research notes. Screening-only search hits and inherited Microsoft-template tutorials are historical material, not scientific citations supporting this project.",
+  "review_date": "2026-12-11",
+  "scope": "Source checks for the Review Compass planning guide. Search logs retain their original dates and screening decisions. The reference list includes methods research, reporting guidance and software documentation.",
   "limits": [
-    "This is a targeted reference and editorial audit, not an exhaustive systematic review.",
-    "Current access levels are recorded per source. Historical search logs and their access descriptions are preserved.",
-    "Official software feature pages are descriptions, not independent evidence of efficacy."
+    "The review covered the sources used in the guide. It was not an exhaustive systematic review.",
+    "The material inspected varies by source. A PubMed abstract gives less detail than a full paper.",
+    "Software documentation describes features. It cannot establish the accuracy of another tool."
   ],
   "references": [
     {
@@ -20,15 +20,15 @@
       "volume": "10",
       "issue": "1",
       "pages": "39",
-      "checked_on": "2026-10-20",
-      "access_level": "abstract",
+      "checked_on": "2026-12-11",
+      "access_level": "full_text",
       "metadata_status": "verified",
       "supported_claims": [
-        "PRISMA-S specifies search-reporting items; it does not validate a search or this app."
+        "PRISMA-S lists 16 items for reporting a search, including where, when and how each source was searched."
       ],
       "limitations": [
-        "Current appraisal used the PubMed abstract, not the full article or supplements.",
-        "Consensus reporting guideline, not a performance trial."
+        "The checklist helps readers inspect the search. It does not measure how many relevant records the search found.",
+        "The full-text check covered the checklist and its explanation."
       ],
       "corrections": [],
       "alternate_urls": [
@@ -48,15 +48,14 @@
       "volume": "6",
       "issue": "7",
       "pages": "101318",
-      "checked_on": "2026-10-20",
+      "checked_on": "2026-12-11",
       "access_level": "abstract",
       "metadata_status": "verified",
       "supported_claims": [
-        "ASReview LAB v.2 describes model-assisted collaborative text screening."
+        "The authors describe how multiple reviewers can screen records collaboratively with a shared model in ASReview LAB v.2."
       ],
       "limitations": [
-        "Current appraisal used the PubMed abstract, not the full article or supplements.",
-        "Version 2 paper is historical context; current repository advertises version 3. No performance inheritance."
+        "The findings concern version 2 of ASReview. They do not establish how Review Compass performs."
       ],
       "corrections": [],
       "alternate_urls": [
@@ -76,15 +75,14 @@
       "volume": "372",
       "issue": null,
       "pages": "n71",
-      "checked_on": "2026-10-20",
+      "checked_on": "2026-12-11",
       "access_level": "abstract",
       "metadata_status": "verified",
       "supported_claims": [
-        "PRISMA 2020 is reporting guidance, with checklists and flow diagrams."
+        "Use the PRISMA 2020 checklist and flow diagrams to report how records, reports and studies moved through the review."
       ],
       "limitations": [
-        "Current appraisal used the PubMed abstract, not the full article or supplements.",
-        "Reporting completeness alone does not establish unbiased review conduct."
+        "A complete report can still describe a review affected by bias."
       ],
       "corrections": [],
       "alternate_urls": [
@@ -104,15 +102,14 @@
       "volume": "169",
       "issue": "7",
       "pages": "467-473",
-      "checked_on": "2026-10-20",
+      "checked_on": "2026-12-11",
       "access_level": "abstract",
       "metadata_status": "verified",
       "supported_claims": [
-        "PRISMA-ScR provides 20 essential and two optional scoping-review reporting items."
+        "PRISMA-ScR gives authors 20 essential and two optional reporting items for scoping reviews."
       ],
       "limitations": [
-        "Current appraisal used the PubMed abstract, not the full article or supplements.",
-        "Reporting guidance is not a substitute for a scoping-review method."
+        "The review team still needs to select appropriate methods."
       ],
       "corrections": [],
       "alternate_urls": [
@@ -132,15 +129,14 @@
       "volume": "75",
       "issue": null,
       "pages": "40-6",
-      "checked_on": "2026-10-20",
+      "checked_on": "2026-12-11",
       "access_level": "abstract",
       "metadata_status": "verified",
       "supported_claims": [
-        "PRESS recommends structured peer review of strategy concepts, operators, vocabulary, syntax and limits."
+        "PRESS guides peer review of search concepts, operators, subject headings, text words, syntax and filters."
       ],
       "limitations": [
-        "Current appraisal used the PubMed abstract, not the full article or supplements.",
-        "No validation of the project’s limited structural scanner."
+        "The planner checks only a subset of structural issues. A specialist still needs to review the strategy."
       ],
       "corrections": [],
       "alternate_urls": [
@@ -160,15 +156,14 @@
       "volume": "166",
       "issue": null,
       "pages": "111229",
-      "checked_on": "2026-10-20",
+      "checked_on": "2026-12-11",
       "access_level": "abstract",
       "metadata_status": "verified",
       "supported_claims": [
-        "Searches in a sampled set of reviews often lacked reporting detail or were not reproducible under the study definition."
+        "Across 453 searches in 100 reviews, 22 searches reported all six items the authors assessed. The team reproduced 47 result counts within 10% of the original count."
       ],
       "limitations": [
-        "Current appraisal used the PubMed abstract, not the full article or supplements.",
-        "One review sample and operational definition; no estimate of Review Compass effectiveness."
+        "Similar totals need not represent the same records. These counts describe this study’s sample."
       ],
       "corrections": [],
       "alternate_urls": [
@@ -188,15 +183,14 @@
       "volume": "20",
       "issue": "3",
       "pages": "e1432",
-      "checked_on": "2026-10-20",
+      "checked_on": "2026-12-11",
       "access_level": "abstract",
       "metadata_status": "verified",
       "supported_claims": [
-        "Reporting of search methods varied among 111 Campbell reviews."
+        "The authors compared how 111 Campbell reviews searched for evidence and documented their methods."
       ],
       "limitations": [
-        "Current appraisal used the PubMed abstract, not the full article or supplements.",
-        "Collection-specific assessment; reporting is not retrieval sensitivity or precision."
+        "Differences in reporting do not tell us the proportion of relevant studies retrieved."
       ],
       "corrections": [],
       "alternate_urls": [
@@ -216,15 +210,14 @@
       "volume": "112",
       "issue": "1",
       "pages": "42-47",
-      "checked_on": "2026-10-20",
+      "checked_on": "2026-12-11",
       "access_level": "abstract",
       "metadata_status": "verified",
       "supported_claims": [
-        "An institutional case describes archiving searches with metadata."
+        "The case study describes how one library stored searches in an institutional repository and made them discoverable using metadata."
       ],
       "limitations": [
-        "Current appraisal used the PubMed abstract, not the full article or supplements.",
-        "Single institutional workflow, not causal evidence of benefit from this recorder."
+        "This is one institution’s workflow. The study did not test the Review Compass recorder."
       ],
       "corrections": [],
       "alternate_urls": [
@@ -244,15 +237,14 @@
       "volume": "20",
       "issue": "1",
       "pages": "259",
-      "checked_on": "2026-10-20",
+      "checked_on": "2026-12-11",
       "access_level": "abstract",
       "metadata_status": "verified",
       "supported_claims": [
-        "A review of 25 guidance documents describes recommendations for tailored forms, instructions, piloting and multiple extractors."
+        "The authors examined 25 guidance documents. Common recommendations included adapting a collection form to the review, writing instructions and piloting the form."
       ],
       "limitations": [
-        "Current appraisal used the PubMed abstract, not the full article or supplements.",
-        "Counts summarize recommendations, not evidence that a particular form prevents errors."
+        "The study counted recommendations. It did not test whether any one form prevents errors."
       ],
       "corrections": [],
       "alternate_urls": [
@@ -272,15 +264,14 @@
       "volume": "107",
       "issue": "2",
       "pages": "210-221",
-      "checked_on": "2026-10-20",
+      "checked_on": "2026-12-11",
       "access_level": "abstract",
       "metadata_status": "verified",
       "supported_claims": [
-        "Search errors were frequent in 137 sampled reviews using MEDLINE/PubMed."
+        "In a sample of 137 systematic reviews, the authors checked MEDLINE/PubMed search strategies for ten kinds of errors."
       ],
       "limitations": [
-        "Current appraisal used the PubMed abstract, not the full article or supplements.",
-        "Sample-specific results; cannot infer the project’s recall or error prevention."
+        "The results belong to the sampled searches. They do not estimate the planner’s error detection rate."
       ],
       "corrections": [],
       "alternate_urls": [
@@ -300,15 +291,14 @@
       "volume": "187",
       "issue": null,
       "pages": "111970",
-      "checked_on": "2026-10-20",
+      "checked_on": "2026-12-11",
       "access_level": "abstract",
       "metadata_status": "verified",
       "supported_claims": [
-        "Evidence-synthesis purposes differ; rapid and living approaches are modes that can apply to different synthesis types."
+        "A review’s purpose informs the choice of synthesis. Rapid and living approaches can apply to several types of synthesis."
       ],
       "limitations": [
-        "Current appraisal used the PubMed abstract, not the full article or supplements.",
-        "Overview article; used for terminology, not comparative effectiveness."
+        "Use this overview to compare terminology and purpose. It does not rank methods by effectiveness."
       ],
       "corrections": [],
       "alternate_urls": [
@@ -328,15 +318,14 @@
       "volume": "22",
       "issue": "10",
       "pages": "1435-43",
-      "checked_on": "2026-10-20",
+      "checked_on": "2026-12-11",
       "access_level": "abstract",
       "metadata_status": "verified",
       "supported_claims": [
-        "SPIDER names Sample, Phenomenon of Interest, Design, Evaluation and Research type."
+        "SPIDER frames a question around the sample, phenomenon of interest, design, evaluation and research type."
       ],
       "limitations": [
-        "Current appraisal used the PubMed abstract, not the full article or supplements.",
-        "The original paper explicitly calls for wider refinement and testing; no universally best framework is established."
+        "The authors call for further testing of this framework for qualitative and mixed methods research."
       ],
       "corrections": [],
       "alternate_urls": [
@@ -356,15 +345,14 @@
       "volume": "52",
       "issue": "5",
       "pages": "546-53",
-      "checked_on": "2026-10-20",
+      "checked_on": "2026-12-11",
       "access_level": "abstract",
       "metadata_status": "verified",
       "supported_claims": [
-        "Integrative reviews may combine diverse empirical and theoretical material."
+        "An integrative review can bring empirical studies and theoretical work together."
       ],
       "limitations": [
-        "Current appraisal used the PubMed abstract, not the full article or supplements.",
-        "Methods proposal in a nursing context; no mandatory PCC frame is established."
+        "The authors propose a method in the context of nursing research."
       ],
       "corrections": [],
       "alternate_urls": [
@@ -384,15 +372,14 @@
       "volume": "11",
       "issue": null,
       "pages": "21",
-      "checked_on": "2026-10-20",
+      "checked_on": "2026-12-11",
       "access_level": "abstract",
       "metadata_status": "verified",
       "supported_claims": [
-        "Realist synthesis develops explanations about context, mechanisms and outcomes; RAMESES supplies reporting standards."
+        "The RAMESES standards describe what to report in a realist synthesis."
       ],
       "limitations": [
-        "Current appraisal used the PubMed abstract, not the full article or supplements.",
-        "Reporting standards, not evidence that a short CMO prompt performs a realist synthesis."
+        "The standards address reporting. Filling in a short planning prompt cannot establish that a realist synthesis has been conducted."
       ],
       "corrections": [],
       "alternate_urls": [
@@ -403,20 +390,21 @@
       "id": "cochrane-05",
       "source_type": "official_documentation",
       "title": "Chapter 5: Collecting data",
-      "authors": "Li T, Higgins JPT, Deeks JJ",
+      "authors": "Li T, Higgins JP, Deeks JJ",
       "year": 2024,
       "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-05",
-      "checked_on": "2026-10-20",
+      "checked_on": "2026-12-11",
       "access_level": "official_documentation",
-      "metadata_status": "verified",
+      "metadata_status": "corrected",
       "supported_claims": [
-        "Studies and reports are distinct; extraction should retain their relationships.",
-        "Structured, piloted forms and planned handling of disagreements support transparent extraction."
+        "Link reports that describe the same study. Pilot the collection form and decide how reviewers will resolve discrepancies."
       ],
       "limitations": [
-        "Chapter last updated October 2019; handbook citation is version 6.5 (2024). Guidance does not evaluate either project."
+        "Chapter updated in October 2019. The handbook’s recommended citation uses 2024."
       ],
-      "corrections": [],
+      "corrections": [
+        "Matched the initials in the chapter’s recommended citation."
+      ],
       "version": "6.5"
     },
     {
@@ -426,14 +414,14 @@
       "authors": "Schünemann HJ et al.",
       "year": 2024,
       "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-14",
-      "checked_on": "2026-10-20",
+      "checked_on": "2026-12-11",
       "access_level": "official_documentation",
       "metadata_status": "verified",
       "supported_claims": [
-        "GRADE evaluates certainty by outcome across a body of evidence; populated cells do not establish certainty."
+        "GRADE considers the certainty of a body of evidence for each outcome. Completing a table alone cannot establish certainty."
       ],
       "limitations": [
-        "Chapter last updated August 2023; guidance is for intervention evidence, not a software quality score."
+        "Chapter updated in August 2023. Its focus is intervention evidence."
       ],
       "corrections": [],
       "version": "6.5"
@@ -445,17 +433,16 @@
       "authors": "ASReview developers",
       "year": null,
       "url": "https://github.com/asreview/asreview",
-      "checked_on": "2026-10-20",
+      "checked_on": "2026-12-11",
       "access_level": "official_documentation",
       "metadata_status": "verified",
       "supported_claims": [
-        "The project implements model-assisted prioritization using human screening labels."
+        "The ASReview project describes how it uses reviewer labels to prioritize records for screening."
       ],
       "limitations": [
-        "Repository README advertised version 3 when checked; the cited 2025 paper evaluates version 2. No code or performance is transferred to these projects."
+        "The repository described version 3 when checked. The linked 2025 article covers version 2."
       ],
-      "corrections": [],
-      "version": "README accessed 2026-10-20"
+      "corrections": []
     },
     {
       "id": "cochrane-02",
@@ -464,14 +451,14 @@
       "authors": "Thomas J et al.",
       "year": 2024,
       "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-02",
-      "checked_on": "2026-10-20",
+      "checked_on": "2026-12-11",
       "access_level": "official_documentation",
       "metadata_status": "corrected",
       "supported_claims": [
-        "Systematic reviews can have broad or narrow questions; purpose and feasibility guide scope."
+        "Choose the scope of an intervention review by considering its purpose and feasibility. A systematic question can be broad or narrow."
       ],
       "limitations": [
-        "Chapter updated August 2023."
+        "Chapter updated in August 2023."
       ],
       "corrections": [
         "Removed the false rule that a broad question cannot suit a systematic review."
@@ -485,14 +472,14 @@
       "authors": "McKenzie JE et al.",
       "year": 2024,
       "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-03",
-      "checked_on": "2026-10-20",
+      "checked_on": "2026-12-11",
       "access_level": "official_documentation",
       "metadata_status": "corrected",
       "supported_claims": [
-        "Plan eligibility and synthesis together; outcome reporting should not routinely be an inclusion requirement."
+        "Plan eligibility alongside the comparisons you intend to make. A missing outcome in a report is generally insufficient reason to exclude an otherwise eligible study."
       ],
       "limitations": [
-        "Chapter updated August 2023; context is intervention reviews."
+        "Chapter updated in August 2023. This advice concerns intervention reviews."
       ],
       "corrections": [
         "Clarified that a missing reported outcome is not automatically grounds for exclusion."
@@ -506,14 +493,14 @@
       "authors": "Lefebvre C et al.",
       "year": 2025,
       "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-04",
-      "checked_on": "2026-10-20",
+      "checked_on": "2026-12-11",
       "access_level": "official_documentation",
       "metadata_status": "verified",
       "supported_claims": [
-        "Use appropriate information sources, text terms and subject headings, and retain search details; consult an information specialist."
+        "Select relevant information sources, combine subject headings with free text and arrange peer review of the strategy before running it."
       ],
       "limitations": [
-        "Chapter updated March 2025; handbook citation is 6.5.1, unlike several other chapters."
+        "Chapter updated in March 2025. The recommended citation uses version 6.5.1."
       ],
       "corrections": [],
       "version": "6.5.1"
@@ -522,39 +509,43 @@
       "id": "cochrane-08",
       "source_type": "official_documentation",
       "title": "Chapter 8: Assessing risk of bias in a randomized trial",
-      "authors": "Higgins JPT et al.",
+      "authors": "Higgins JP et al.",
       "year": 2024,
       "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-08",
-      "checked_on": "2026-10-20",
+      "checked_on": "2026-12-11",
       "access_level": "official_documentation",
-      "metadata_status": "verified",
+      "metadata_status": "corrected",
       "supported_claims": [
-        "RoB 2 assesses specific randomized-trial results using domain judgments and written reasons."
+        "Use RoB 2 to assess a particular result from a randomized trial. Explain the basis for each domain judgment."
       ],
       "limitations": [
-        "Chapter updated October 2019; not an appraisal tool for every study design."
+        "Chapter updated in October 2019. Other study designs may need a different tool."
       ],
-      "corrections": [],
+      "corrections": [
+        "Matched the initials in the chapter’s recommended citation."
+      ],
       "version": "6.5"
     },
     {
       "id": "cochrane-10",
       "source_type": "official_documentation",
       "title": "Chapter 10: Analysing data and undertaking meta-analyses",
-      "authors": "Deeks JJ et al.",
-      "year": 2024,
+      "authors": "Deeks JJ, Higgins JP, Altman DG, McKenzie JE, Veroniki AA, Simmonds M, editors",
+      "year": 2026,
       "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-10",
-      "checked_on": "2026-10-20",
+      "checked_on": "2026-12-11",
       "access_level": "official_documentation",
-      "metadata_status": "verified",
+      "metadata_status": "corrected",
       "supported_claims": [
-        "Meta-analysis statistically combines results; compatibility, bias and heterogeneity require judgment."
+        "Consider whether a pooled estimate would answer the question. Examine variation across studies and test how influential choices affect the result."
       ],
       "limitations": [
-        "Chapter updated November 2024; the app performs no meta-analysis."
+        "Chapter updated in November 2026. Review Compass does not calculate a pooled estimate."
       ],
-      "corrections": [],
-      "version": "6.5"
+      "corrections": [
+        "Updated the year and chapter editors to match the November 2026 revision of Chapter 10 in version 6.5.1."
+      ],
+      "version": "6.5.1"
     },
     {
       "id": "cochrane-handbook",
@@ -563,14 +554,14 @@
       "authors": "Cochrane",
       "year": null,
       "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current",
-      "checked_on": "2026-10-20",
+      "checked_on": "2026-12-11",
       "access_level": "official_documentation",
       "metadata_status": "verified",
       "supported_claims": [
-        "Entry point for chapter-specific intervention-review guidance."
+        "Start here for guidance on intervention reviews and links to the individual handbook chapters."
       ],
       "limitations": [
-        "Consult chapter-specific versions above rather than assigning one date to every chapter."
+        "The chapters have different update dates. Use the citation supplied with each chapter."
       ],
       "corrections": []
     },
@@ -581,11 +572,11 @@
       "authors": "PRISMA Executive",
       "year": null,
       "url": "https://www.prisma-statement.org/prisma-2020",
-      "checked_on": "2026-10-20",
+      "checked_on": "2026-12-11",
       "access_level": "official_documentation",
       "metadata_status": "verified",
       "supported_claims": [
-        "Official site provides checklists, flow templates and links to the statement and explanation."
+        "Find the checklists, flow diagram templates and explanation for PRISMA 2020."
       ],
       "limitations": [],
       "corrections": []
@@ -597,11 +588,11 @@
       "authors": "PRISMA Executive",
       "year": null,
       "url": "https://www.prisma-statement.org/prisma-search",
-      "checked_on": "2026-10-20",
+      "checked_on": "2026-12-11",
       "access_level": "official_documentation",
       "metadata_status": "verified",
       "supported_claims": [
-        "Official page links the 2021 PRISMA-S statement and search-reporting resources."
+        "Find the PRISMA-S checklist in editable and printable formats."
       ],
       "limitations": [],
       "corrections": []
@@ -613,11 +604,11 @@
       "authors": "PRISMA Executive",
       "year": null,
       "url": "https://www.prisma-statement.org/scoping",
-      "checked_on": "2026-10-20",
+      "checked_on": "2026-12-11",
       "access_level": "official_documentation",
       "metadata_status": "verified",
       "supported_claims": [
-        "Official site provides the 2018 extension and scoping-review checklist."
+        "Find the PRISMA-ScR checklist and the 2018 guidance for reporting a scoping review."
       ],
       "limitations": [],
       "corrections": []
@@ -629,33 +620,32 @@
       "authors": "JBI",
       "year": null,
       "url": "https://jbi-global.atlassian.net/wiki/spaces/MANUAL/overview",
-      "checked_on": "2026-10-20",
+      "checked_on": "2026-12-11",
       "access_level": "official_documentation",
       "metadata_status": "verified",
       "supported_claims": [
-        "JBI covers multiple forms of evidence synthesis; online chapters can change between PDF editions."
+        "The manual organizes its guidance by the kind of evidence synthesis the team plans to conduct."
       ],
       "limitations": [
-        "Only the overview and cited question section were inspected in this review."
+        "The check covered the overview and the section on scoping questions."
       ],
-      "corrections": [],
-      "version": "Online manual accessed 2026-10-20"
+      "corrections": []
     },
     {
       "id": "jbi-question",
       "source_type": "official_documentation",
       "title": "10.2.3 Defining and aligning the objective/s and question/s",
-      "authors": "JBI; page attributed to Carolyn Phillips",
+      "authors": "JBI (page attributed to Carolyn Phillips)",
       "year": null,
       "url": "https://jbi-global.atlassian.net/wiki/spaces/MANUAL/pages/355862687/10.2.3+Defining+and+aligning+the+objective+s+and+question+s",
-      "checked_on": "2026-10-20",
+      "checked_on": "2026-12-11",
       "access_level": "official_documentation",
       "metadata_status": "verified",
       "supported_claims": [
-        "JBI suggests PCC for scoping questions and aligning objectives, questions and methods."
+        "JBI suggests population, concept and context (PCC) for scoping questions. Adapt the framework to the objective."
       ],
       "limitations": [
-        "Page displays Aug 27 without a year; no publication year is inferred."
+        "The page displays an August 27 update without a year."
       ],
       "corrections": []
     },
@@ -666,14 +656,14 @@
       "authors": "National Library of Medicine",
       "year": 2026,
       "url": "https://pubmed.ncbi.nlm.nih.gov/help/",
-      "checked_on": "2026-10-20",
+      "checked_on": "2026-12-11",
       "access_level": "official_documentation",
       "metadata_status": "verified",
       "supported_claims": [
-        "Phrase, field-tag and automatic term-mapping behavior is platform-specific."
+        "Consult the PubMed guide before choosing field tags or phrase searches. These choices can change how PubMed maps terms."
       ],
       "limitations": [
-        "Relevant search sections inspected; guide updated September 30, 2026."
+        "The guide lists September 30, 2026 as its last update."
       ],
       "corrections": [],
       "version": "Updated 2026-09-30"
@@ -682,17 +672,17 @@
       "id": "prov-o",
       "source_type": "official_documentation",
       "title": "PROV-O: The PROV Ontology",
-      "authors": "Lebo T, Sahoo S, McGuinness D, editors; W3C",
+      "authors": "Lebo T, Sahoo S, McGuinness D, editors (W3C)",
       "year": 2013,
       "url": "https://www.w3.org/TR/2013/REC-prov-o-20130430/",
-      "checked_on": "2026-10-20",
+      "checked_on": "2026-12-11",
       "access_level": "official_documentation",
       "metadata_status": "verified",
       "supported_claims": [
-        "wasRevisionOf represents a revision relation between entities."
+        "The property wasRevisionOf describes the relationship between a revision and its source."
       ],
       "limitations": [
-        "Custom JSON is not RDF or a PROV-O implementation; a relation alone does not authenticate history."
+        "The planner stores its own JSON history. It does not implement PROV-O or authenticate the history."
       ],
       "corrections": [],
       "version": "W3C Recommendation 2013-04-30"
@@ -704,32 +694,32 @@
       "authors": "Cochrane Rapid Reviews Methods Group",
       "year": 2024,
       "url": "https://methods.cochrane.org/rapidreviews/cochrane-rr-methods",
-      "checked_on": "2026-10-20",
+      "checked_on": "2026-12-11",
       "access_level": "official_documentation",
       "metadata_status": "verified",
       "supported_claims": [
-        "Links updated guidance for rapid reviews of effectiveness."
+        "The Cochrane Rapid Reviews Methods Group links its updated guidance for rapid reviews of effectiveness."
       ],
       "limitations": [
-        "Guidance is specific to review purpose; rapid is not a license to omit unreported steps."
+        "Check whether this scope fits the review question before applying the guidance."
       ],
       "corrections": []
     },
     {
       "id": "rapid-2024",
       "source_type": "peer_reviewed_article",
-      "title": "Updated recommendations for the Cochrane rapid review methods guidance for rapid reviews of effectiveness",
-      "authors": "Garritty C et al.",
+      "title": "Updated recommendations for the Cochrane rapid review methods guidance for rapid reviews of effectiveness.",
+      "authors": "Chantelle Garritty et al.",
       "year": 2024,
       "url": "https://doi.org/10.1136/bmj-2023-076335",
-      "checked_on": "2026-10-20",
+      "checked_on": "2026-12-11",
       "access_level": "metadata_only",
       "metadata_status": "verified",
       "supported_claims": [
-        "Current official rapid-review resource points to this guidance."
+        "The Cochrane Rapid Reviews Methods Group lists this 2024 article as its updated guidance on rapid reviews of effectiveness."
       ],
       "limitations": [
-        "PubMed metadata and official resource inspected; no PubMed abstract was available and the full paper was not read."
+        "PubMed supplied a citation without an abstract. This entry relies on the citation and the methods group’s page. The full paper was not assessed."
       ],
       "corrections": [],
       "doi": "10.1136/bmj-2023-076335",
@@ -756,6 +746,86 @@
         "access": "official handbook, extraction and reconciliation guidance",
         "finding": "Supports planned human extraction/reconciliation; no completion count or literal keyword signal certifies review quality."
       }
+    ]
+  },
+  "initial_review_date": "2026-10-20",
+  "topics": [
+    {
+      "id": "questions",
+      "title": "Question and scope",
+      "sources": [
+        "pmid-40914296",
+        "cochrane-handbook",
+        "cochrane-02",
+        "cochrane-03",
+        "jbi-online",
+        "jbi-question"
+      ]
+    },
+    {
+      "id": "designs",
+      "title": "Review designs",
+      "sources": [
+        "pmid-22829486",
+        "pmid-16268861",
+        "pmid-23360677",
+        "cochrane-rapid",
+        "rapid-2024"
+      ]
+    },
+    {
+      "id": "search",
+      "title": "Search strategies",
+      "sources": [
+        "cochrane-04",
+        "pmid-27005575",
+        "pubmed-help",
+        "pmid-31019390",
+        "pmid-38052277",
+        "pmid-39176233",
+        "pmid-38911529",
+        "prov-o"
+      ]
+    },
+    {
+      "id": "screening",
+      "title": "Screening and extraction",
+      "sources": [
+        "cochrane-05",
+        "pmid-33076832",
+        "pmid-40926967",
+        "asreview-repository"
+      ]
+    },
+    {
+      "id": "synthesis",
+      "title": "Bias and synthesis",
+      "sources": [
+        "cochrane-08",
+        "cochrane-10",
+        "cochrane-14"
+      ]
+    },
+    {
+      "id": "reporting",
+      "title": "Reporting checklists",
+      "sources": [
+        "pmid-33782057",
+        "prisma-2020-site",
+        "pmid-33499930",
+        "prisma-search-site",
+        "pmid-30178033",
+        "prisma-scr-site"
+      ]
+    }
+  ],
+  "maintenance_review_2026_12_11": {
+    "date": "2026-12-11",
+    "scope": "Rechecked 15 publication records in PubMed and consulted the 17 linked guides, standards and software sources. The access labels distinguish the PRISMA-S full-text check, 13 abstracts and one citation without an abstract. The earlier audit is preserved in the repository history.",
+    "changes": [
+      "Follow the recommended citations of the individual Cochrane chapters, including the Chapter 10 revision of November 2026.",
+      "Keep the version 2 ASReview paper separate from the version 3 software documentation.",
+      "Connect each reference to a review task and name the limits of the evidence."
     ]
   }
 }

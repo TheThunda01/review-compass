@@ -11,8 +11,10 @@
     >
     <title>Review Compass | Cochrane-Informed Methods</title>
     <link rel="stylesheet" href="./styles.css">
+    <link rel="stylesheet" href="./guide.css">
   </head>
-  <body class="site-body">
+  <body class="site-body guide">
+    <a class="guide-skip" href="#methods">Skip to methods</a>
     <header class="site-header">
       <a class="site-brand" href="./index.html" aria-label="Review Compass home">
         <span class="brand-mark small" aria-hidden="true">
@@ -27,183 +29,134 @@
         <a href="./index.html">Overview</a>
         <a href="./planner.html">Planner</a>
         <a href="./review-types.html">Review Types</a>
-        <a class="is-current" href="./cochrane-methods.html">Methods</a>
+        <a class="is-current" aria-current="page" href="./cochrane-methods.html">Methods</a>
         <a href="./common-gaps.html">Gaps</a>
         <a href="./references.html">References</a>
       </nav>
     </header>
 
-    <main class="site-main narrow">
-      <section class="page-title" aria-labelledby="methods-title">
-        <p class="surface-label">Cochrane-informed process</p>
-        <h1 id="methods-title">A thorough review plan is built in layers.</h1>
-        <p>
-          The Cochrane Handbook is written for systematic reviews of interventions, but many of its planning
-          habits are useful for student evidence syntheses: state the question, define eligibility, document the
-          search, select studies transparently, collect data consistently, appraise bias, synthesize carefully,
-          and report the certainty and limitations.
-        </p>
-      </section>
+    <main class="site-main" id="methods" tabindex="-1">
+      <div class="guide-intro">
+        <p class="surface-label">Methods</p>
+        <h1 id="methods-title">Plan an evidence review</h1>
+        <p>Use these seven steps to discuss a protocol with your team. The <a href="./references.html#cochrane-handbook">Cochrane Handbook</a> focuses on intervention reviews. For other questions, start by <a href="./review-types.html">comparing review designs</a>.</p>
+      </div>
 
-      <section class="method-map" aria-label="Cochrane-informed process diagram">
-        <article>
-          <span>1</span>
-          <strong>Scope and question</strong>
-          <p>Clarify whether the project is broad, narrow, or a staged review.</p>
-        </article>
-        <article>
-          <span>2</span>
-          <strong>Eligibility</strong>
-          <p>Define eligibility and planned outcomes. For intervention reviews, absent outcome reporting is not normally a reason to exclude an otherwise eligible study.</p>
-        </article>
-        <article>
-          <span>3</span>
-          <strong>Search and selection</strong>
-          <p>Use multiple appropriate sources, record exact strategies, and document record flow.</p>
-        </article>
-        <article>
-          <span>4</span>
-          <strong>Data collection</strong>
-          <p>Use a structured, piloted form that is tied to the question and criteria.</p>
-        </article>
-        <article>
-          <span>5</span>
-          <strong>Bias and synthesis</strong>
-          <p>Match appraisal and analysis choices to the study designs and available data.</p>
-        </article>
-        <article>
-          <span>6</span>
-          <strong>Reporting</strong>
-          <p>Use the right checklist and explain certainty, limitations, and conflicts.</p>
-        </article>
-      </section>
+      <div class="method-layout">
+        <aside aria-label="Guide contents">
+          <div class="source-tools">
+            <nav class="topic-index" aria-label="Planning steps">
+              <a href="#question"><span>01</span> Question and scope</a>
+              <a href="#eligibility"><span>02</span> Eligibility</a>
+              <a href="#searching"><span>03</span> Search and selection</a>
+              <a href="#extraction"><span>04</span> Data collection</a>
+              <a href="#bias"><span>05</span> Risk of bias</a>
+              <a href="#synthesis"><span>06</span> Synthesis</a>
+              <a href="#reporting"><span>07</span> Reporting</a>
+              <a href="#rapid">Rapid reviews</a>
+              <a href="#route-map-title">Planning diagram</a>
+            </nav>
+          </div>
+        </aside>
+        <section class="method-sections" aria-label="Detailed guidance">
+          <article id="question" tabindex="-1">
+            <p class="surface-label">Step 1</p>
+            <h2>Who needs the answer?</h2>
+            <p>Write one sentence naming the decision the review will inform. A broad question can suit a systematic review if the team can explain how it will handle the different populations and settings. <a href="./references.html#cochrane-02">Thomas et al. (2024)</a> discuss how scope shapes the rest of the review.</p>
+            <ul>
+              <li>Identify who will use the answer and check for overlapping reviews and protocols.</li>
+              <li>For an intervention question, consider population, intervention, comparator and outcome (PICO).</li>
+              <li>For a scoping question, <a href="./references.html#jbi-question">JBI suggests</a> population, concept and context (PCC). Adapt the framework to the objective.</li>
+            </ul>
+            <a class="return-link" href="./planner.html#tab-question">Draft the question</a>
+          </article>
 
-      <section class="diagram-showcase" aria-labelledby="route-map-title">
-        <div class="section-heading compact">
-          <p class="surface-label">Diagram for sharing</p>
-          <h2 id="route-map-title">The route map shows how students move from an idea to a transparent review plan.</h2>
-          <p>
-            This scalable vector graphic (SVG) summarizes the planner’s sequence. It is a teaching illustration; completing a step in the app does not establish that the research task has been completed.
-          </p>
-        </div>
-        <figure>
-          <img src="./assets/review-compass-method-route-map.svg" alt="Route map from research idea to question, review type, protocol, search, screening, extraction, appraisal, synthesis, reporting, and transparent review plan.">
-          <figcaption>
-            Use the diagram to explain why Review Compass asks students to choose the review type before finalizing
-            search, screening, extraction, and reporting decisions.
-          </figcaption>
-        </figure>
-      </section>
+          <article id="eligibility" tabindex="-1">
+            <p class="surface-label">Step 2</p>
+            <h2>Which studies qualify?</h2>
+            <p>Write the eligibility rules before screening. <a href="./references.html#cochrane-03">McKenzie et al. (2024)</a> explain why eligibility and the planned comparisons belong together.</p>
+            <ul>
+              <li>Specify populations, interventions or concepts, settings and eligible designs. Give examples on either side of a difficult boundary.</li>
+              <li>For an intervention review, distinguish an outcome that was never measured from one that was measured but left out of a report. Missing results alone generally do not justify exclusion.</li>
+              <li>Plan how to group the studies. Record the date and reason for any later change to the rules.</li>
+            </ul>
+          </article>
 
-      <section class="method-sections" aria-label="Detailed method guidance">
-        <article id="question">
-          <p class="surface-label">Step 1</p>
-          <h2>Define the question and scope.</h2>
-          <p>
-            <a href="./references.html#cochrane-02">Thomas et al. (2024)</a> describe the review question as the first major decision because it guides eligibility,
-            searching, data collection, synthesis, and presentation. For student projects, this means the topic
-            should become a complete question before the search is treated as final.
-          </p>
-          <ul>
-            <li>Write the primary objective in one complete sentence.</li>
-            <li>Choose a frame suited to the purpose: PICO means Population, Intervention, Comparator, Outcome; PCC means Population, Concept, Context. Breadth alone does not decide the review type.</li>
-            <li>Check for overlapping reviews and ongoing protocols before investing weeks of work.</li>
-            <li>Ask who will use the review and what decision, map, or learning goal it should support.</li>
-          </ul>
-        </article>
+          <article id="searching" tabindex="-1">
+            <p class="surface-label">Step 3</p>
+            <h2>How will you find and select studies?</h2>
+            <p><a href="./references.html#cochrane-04">Lefebvre et al. (2025)</a> recommend peer review before running a search. Ask a librarian or information specialist to check the strategy using <a href="./references.html#pmid-27005575">PRESS</a>. Use <a href="./references.html#pmid-33499930">PRISMA-S</a> to plan how to report it.</p>
+            <ul>
+              <li>Name each database and platform. Save the exact strategy, search date, result count and reason for each restriction.</li>
+              <li>Check subject headings, alternative spellings and field tags in each database. Test the search against known relevant studies.</li>
+              <li>Specify who will remove duplicates, screen records and review reports. Decide how to resolve disagreements and retain reasons for exclusions.</li>
+            </ul>
+            <a class="return-link" href="./planner.html#tab-search">Inspect the search draft</a>
+          </article>
 
-        <article id="eligibility">
-          <p class="surface-label">Step 2</p>
-          <h2>Pre-specify eligibility criteria and grouping decisions.</h2>
-          <p>
-            <a href="./references.html#cochrane-03">McKenzie et al. (2024)</a> distinguish systematic reviews from narrative reviews by the use of pre-specified
-            inclusion and exclusion criteria. Those criteria should be connected to the question and to the
-            planned synthesis, not invented after seeing the search results.
-          </p>
-          <ul>
-            <li>Define who or what must be studied, what concept or intervention must appear, and which study designs are eligible.</li>
-            <li>State what will be excluded and why, especially protocols without results, opinion pieces, wrong populations, or wrong settings.</li>
-            <li>Plan how related populations, interventions, outcomes, or study designs will be grouped for synthesis.</li>
-            <li>Document and justify any later eligibility changes instead of quietly changing the rules.</li>
-          </ul>
-        </article>
+          <article id="extraction" tabindex="-1">
+            <p class="surface-label">Step 4</p>
+            <h2>Can two reviewers use the same form?</h2>
+            <p><a href="./references.html#cochrane-05">Li et al. (2024)</a> explain why reports about one study need to stay linked. <a href="./references.html#pmid-33076832">Büchter et al. (2020)</a> found recommendations for tailored forms, clear instructions and pilot testing across 25 guidance documents.</p>
+            <ul>
+              <li>Define the values allowed in each field and how to record missing information.</li>
+              <li>Try the form on a small set of reports. Compare entries and revise ambiguous instructions before proceeding.</li>
+              <li>Record the report, page or table supporting each value. Keep the original entries and explain how disagreements were resolved.</li>
+            </ul>
+            <a class="return-link" href="./planner.html#tab-extract">Inspect extraction fields</a>
+          </article>
 
-        <article id="searching">
-          <p class="surface-label">Step 3</p>
-          <h2>Build a reproducible search with an information specialist when possible.</h2>
-          <p>
-            <a href="./references.html#cochrane-04">Lefebvre et al. (2025)</a> recommend a systematic and comprehensive approach to identifying eligible studies and
-            strongly recommends peer review of search strategies by a suitably qualified librarian or information
-            specialist. <a href="./references.html#pmid-33499930">Rethlefsen et al. (2021), PRISMA-S</a>, add a reporting checklist for sources, search strategies, limits, dates, and
-            deduplication.
-          </p>
-          <ul>
-            <li>Name every database, platform, registry, website, and supplementary source.</li>
-            <li>Keep the full search strategy for each source, not just a list of concepts.</li>
-            <li>Record the date searched, limits used, number of records retrieved, and deduplication process.</li>
-            <li>Avoid arbitrary date and language restrictions unless the restriction is justified and reported.</li>
-          </ul>
-        </article>
+          <article id="bias" tabindex="-1">
+            <p class="surface-label">Step 5</p>
+            <h2>What could distort a result?</h2>
+            <p><a href="./references.html#cochrane-08">Higgins et al. (2024)</a> describe the RoB 2 tool for a specific result in a randomized trial. Select an appraisal method suited to the design and question.</p>
+            <ul>
+              <li>Identify the outcome, time point and comparison being assessed.</li>
+              <li>Record the evidence and reasoning behind each judgment. Decide how concerns will affect the synthesis.</li>
+            </ul>
+          </article>
 
-        <article id="extraction">
-          <p class="surface-label">Step 4</p>
-          <h2>Use a structured data collection form and pilot it.</h2>
-          <p>
-            <a href="./references.html#cochrane-05">Li et al. (2024)</a> state that systematic reviews should collect data with structured forms and that piloting
-            the form is highly desirable. <a href="./references.html#pmid-33076832">Büchter et al. (2020)</a> also find frequent guidance recommending customized
-            or adapted forms, clear instructions, training, and pilot testing.
-          </p>
-          <ul>
-            <li>Define each field before extraction begins.</li>
-            <li>Pilot the form on a small sample of records and revise unclear fields.</li>
-            <li>Keep citation details, design, population, intervention or concept, outcomes, findings, and limitations traceable.</li>
-            <li>Document disagreements and how the team resolved them.</li>
-          </ul>
-        </article>
+          <article id="synthesis" tabindex="-1">
+            <p class="surface-label">Step 6</p>
+            <h2>Which results belong together?</h2>
+            <p>Before pooling results, explain what a combined estimate would mean. <a href="./references.html#cochrane-10">Deeks et al. (2026)</a> discuss how differences between studies and choices made during analysis can change the conclusion.</p>
+            <ul>
+              <li>Check that the populations, comparisons, outcomes and designs answer a common question.</li>
+              <li>Plan how to examine variation between studies and test whether influential decisions change the result. If pooling would mislead, describe how you will present results separately.</li>
+              <li>For intervention reviews, <a href="./references.html#cochrane-14">Schünemann et al. (2024)</a> explain how GRADE assesses certainty across studies for each outcome.</li>
+            </ul>
+          </article>
 
-        <article id="bias">
-          <p class="surface-label">Step 5</p>
-          <h2>Assess bias with the right tool for the included evidence.</h2>
-          <p>
-            <a href="./references.html#cochrane-08">Higgins et al. (2024)</a> describe risk of bias: concern that study methods systematically distort a result. For randomized trials, Cochrane recommends the revised risk-of-bias tool, RoB 2,
-            which uses domain-level signaling questions and written justifications. Other designs require other
-            fit-for-purpose appraisal tools.
-          </p>
-          <ul>
-            <li>Choose the appraisal tool before extraction when possible.</li>
-            <li>Assess the result or outcome that matters for the review question, not only the article as a whole.</li>
-            <li>Write a reason for each judgment so readers can see how the conclusion was reached.</li>
-            <li>Reflect bias concerns in synthesis and limitations instead of hiding them in a table.</li>
-          </ul>
-        </article>
+          <article id="reporting" tabindex="-1">
+            <p class="surface-label">Step 7</p>
+            <h2>Can a reader follow each decision?</h2>
+            <p>Use the <a href="./references.html#prisma-2020-site">PRISMA 2020 resources</a> for systematic reviews or the <a href="./references.html#prisma-scr-site">PRISMA-ScR checklist</a> for a scoping review. Check the reporting guidance that fits your design.</p>
+            <ul>
+              <li>Reconcile the number of database records, reports retrieved and distinct studies included. Two reports can describe the same study.</li>
+              <li>Explain changes from the protocol, remaining uncertainties, funding and competing interests.</li>
+              <li>Show what was done and what is still planned. A completed checklist alone cannot rule out bias.</li>
+            </ul>
+            <a class="return-link" href="./planner.html#tab-flow">Check the example counts</a>
+          </article>
 
-        <article id="synthesis">
-          <p class="surface-label">Step 6</p>
-          <h2>Plan synthesis before collecting extra data.</h2>
-          <p>
-            Meta-analysis can be appropriate when studies are sufficiently comparable and effect estimates can be
-            combined responsibly. <a href="./references.html#cochrane-10">Deeks et al. (2024)</a> also ask authors to consider heterogeneity (variation between studies), missing data, and
-            whether a summary effect is interpretable. If pooling is not appropriate, a structured narrative or another question-appropriate synthesis may be more informative. Mapping and thematic synthesis answer different questions and are not interchangeable fallback methods.
-          </p>
-          <ul>
-            <li>State whether findings will be grouped by population, concept, intervention, outcome, context, or design.</li>
-            <li>Only pool data when the comparison, outcome, and study designs are compatible enough to support it.</li>
-            <li>Track heterogeneity and explain why results do or do not belong together.</li>
-            <li>For important intervention outcomes, consider GRADE (Grading of Recommendations Assessment, Development and Evaluation) to assess certainty across the body of evidence; see Schünemann et al. (2024).</li>
-          </ul>
-        </article>
+          <article id="rapid" tabindex="-1">
+            <p class="surface-label">Rapid reviews</p>
+            <h2>What will change under a shorter deadline?</h2>
+            <p>For a rapid review of effectiveness, start with the <a href="./references.html#cochrane-rapid">Cochrane Rapid Reviews Methods Group</a> and its <a href="./references.html#rapid-2024">2024 guidance</a>. List each restriction, why it is necessary and how it could affect the answer. For example, if you search fewer databases, explain which evidence the team might miss.</p>
+          </article>
 
-        <article id="rapid">
-          <p class="surface-label">Rapid review note</p>
-          <h2>Shortcuts are methods decisions, not hidden conveniences.</h2>
-          <p>
-            The <a href="./references.html#cochrane-rapid">Cochrane Rapid Reviews Methods Group (2024)</a> provides guidance on rapid reviews of effectiveness. These reviews use systematic and explicit
-            methods while narrowing, restricting, or omitting parts of the full systematic review process to
-            answer urgent questions more quickly. A student rapid review should therefore state exactly what was
-            shortened, why that shortcut was acceptable, and how it may affect confidence.
-          </p>
-        </article>
-      </section>
+          <article>
+            <h2 id="route-map-title" tabindex="-1">Planning diagram</h2>
+            <figure>
+              <a href="./assets/review-compass-method-route-map.svg">
+                <img src="./assets/review-compass-method-route-map.svg" alt="Open the full diagram from the initial idea through the review design, search, screening, extraction, appraisal and reporting plan.">
+              </a>
+              <figcaption>The diagram illustrates how the planning decisions connect. Open it at full size to read the labels.</figcaption>
+            </figure>
+            <a class="return-link" href="#methods">Back to planning steps ↑</a>
+          </article>
+        </section>
+      </div>
     </main>
   </body>
 </html>

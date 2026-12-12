@@ -120,16 +120,22 @@ With Node.js 22 or later:
 node --test tests/*.test.mjs
 ```
 
-The tests cover relevant and empty records, absent keywords, negation, exclusion cues, partial-word errors such as `rat` matching `rate`, Unicode phrases, literal regular-expression characters, exports, and the separation between entered text and completed work. GitHub Actions runs these checks and checks the two UI modules for JavaScript syntax errors.
+The tests check keyword matching, the limits of negation handling, empty records, screening counts, exports, search histories and citation links. GitHub Actions also checks the syntax of the planner’s two JavaScript modules.
 
-### Sources and scope
+### Find and update sources
 
-The project uses published reporting guidance as a reference for planning prompts. PRISMA-S supports transparent reporting of search methods; it does not validate this app or convert a checklist into a measure of review quality. An established research tool such as ASReview LAB uses trained models and reviewer labels for a different screening workflow. This app neither implements that system nor claims comparable performance.
+Choose **Methods** for a [seven-step planning guide](review-compass-showcase/cochrane-methods.html). In **References**, choose a topic or search by author, title, PubMed ID or DOI. Each title links to its source. The same [annotated references](docs/references.md) are available on GitHub. The topic links work without JavaScript.
 
-- Rethlefsen ML et al. (2021). PRISMA-S: an extension to the PRISMA Statement for Reporting Literature Searches in Systematic Reviews. *Systematic Reviews*, 10, 39. [Rethlefsen et al. (2021): doi:10.1186/s13643-020-01542-z](https://doi.org/10.1186/s13643-020-01542-z).
-- de Bruin J et al. (2025). ASReview LAB v.2: Open-source text screening with multiple agents and a crowd of experts. *Patterns*, 6(7), 101318. [doi:10.1016/j.patter.2025.101318](https://doi.org/10.1016/j.patter.2025.101318).
+- [PRISMA-S](https://doi.org/10.1186/s13643-020-01542-z) lists 16 items for reporting a search. Ticking a box cannot establish that the search found every relevant study.
+- [Cochrane Handbook, Chapter 10](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-10) explains why differences between studies matter when combining their results. Review Compass helps plan a synthesis. It does not pool results.
+- [ASReview LAB v.2](https://doi.org/10.1016/j.patter.2025.101318) describes collaborative screening with a model. The [ASReview project](https://github.com/asreview/asreview) also documents version 3. Neither version provides a performance estimate for this planner’s keyword rules.
 
-The 2025 ASReview citation concerns version 2; its current repository advertises version 3. Results and capabilities must be attributed to the evaluated version. The [in-app reference page](review-compass-showcase/references.html) includes the broader educational sources. No sensitivity, specificity, recall, reliability, or time-saving estimate has been established for Review Compass.
+To update a citation, edit [the source list](docs/reference-audit.json), including its access level, evidence limits and topic. From the repository root, run the following commands and commit both rendered files with the source list.
+
+```sh
+node tools/render-references.mjs
+node tools/render-references.mjs --check
+```
 
 ### Data handling and repository history
 

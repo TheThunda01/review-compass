@@ -1,0 +1,49 @@
+import assert from 'node:assert/strict';
+import {execFileSync} from 'node:child_process';
+import {readFileSync, readdirSync} from 'node:fs';
+import test from 'node:test';
+import {fileURLToPath} from 'node:url';
+
+const root = new URL('../', import.meta.url);
+const site = new URL('review-compass-showcase/', root);
+const read = url => readFileSync(url, 'utf8');
+const audit = JSON.parse(read(new URL('docs/reference-audit.json', root)));
+
+test('the annotated bibliography and the browser guide match the source list', () => {
+  const render = fileURLToPath(new URL('tools/render-references.mjs', root));
+  execFileSync(process.execPath, [render, '--check']);
+});
+
+test('the reference list works without a script and preserves every public citation ID', () => {
+  const page = read(new URL('references.html', site));
+  const articles = [...page.matchAll(/<article id="([^"]+)"[^>]*data-source[^>]*>/g)];
+  const expected = audit.references.map(ref => ref.id).sort();
+  assert.deepEqual(articles.map(match => match[1]).sort(), expected);
+  assert.equal(articles.some(match => /\bhidden\b/.test(match[0])), false);
+  for (const ref of audit.references) {
+    assert.ok(page.includes(`href="${ref.url.replaceAll('&', '&amp;')}"`), ref.id);
+    if (ref.pmid) assert.ok(page.includes(`https://pubmed.ncbi.nlm.nih.gov/${ref.pmid}/`), ref.id);
+  }
+});
+
+test('each navigation link finds a distinct target on the destination page', () => {
+  const files = readdirSync(site).filter(path => path.endsWith('.html'));
+  const pages = new Map(files.map(name => {
+    const url = new URL(name, site);
+    const source = read(url);
+    const ids = [...source.matchAll(/\sid="([^"]+)"/g)].map(match => match[1]);
+    assert.equal(new Set(ids).size, ids.length, `duplicate id in ${name}`);
+    assert.equal((source.match(/aria-current="page"/g) || []).length, 1, name);
+    return [url.pathname, {source, ids: new Set(ids)}];
+  }));
+  for (const [file, {source}] of pages) {
+    for (const [, href] of source.matchAll(/<a\s[^>]*?href="([^"]+)"/g)) {
+      const dest = new URL(href, new URL(file, site));
+      if (!dest.href.startsWith(site.href) || !dest.pathname.endsWith('.html')) continue;
+      assert.ok(pages.has(dest.pathname), `${file} links to missing ${href}`);
+      if (dest.hash) {
+        assert.ok(pages.get(dest.pathname).ids.has(decodeURIComponent(dest.hash.slice(1))), `${file} links to missing ${href}`);
+      }
+    }
+  }
+});

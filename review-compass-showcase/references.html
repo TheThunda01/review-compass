@@ -11,8 +11,11 @@
     >
     <title>Review Compass | References</title>
     <link rel="stylesheet" href="./styles.css">
+    <link rel="stylesheet" href="./guide.css">
+    <script src="./src/references.mjs" type="module"></script>
   </head>
-  <body class="site-body">
+  <body class="site-body guide">
+    <a class="guide-skip" href="#sources">Skip to sources</a>
     <header class="site-header">
       <a class="site-brand" href="./index.html" aria-label="Review Compass home">
         <span class="brand-mark small" aria-hidden="true">
@@ -29,56 +32,299 @@
         <a href="./review-types.html">Review Types</a>
         <a href="./cochrane-methods.html">Methods</a>
         <a href="./common-gaps.html">Gaps</a>
-        <a class="is-current" href="./references.html">References</a>
+        <a class="is-current" aria-current="page" href="./references.html">References</a>
       </nav>
     </header>
 
-    <main class="site-main narrow">
-      <section class="page-title" aria-labelledby="refs-title">
-        <p class="surface-label">References and rationale</p>
-        <h1 id="refs-title">Sources behind the planning guidance.</h1>
-        <p>
-          Review Compass is an educational planning tool. It summarizes reliable methods guidance in plain
-          language, but students should still consult the original sources, mentors, and librarians before using
-          a plan for a formal protocol or manuscript.
-        </p>
-      </section>
+    <main class="site-main" id="sources" tabindex="-1">
+      <div class="guide-intro">
+        <p class="surface-label">Methods and evidence</p>
+        <h1>Find a source</h1>
+        <p>Choose a review task. A linked title opens the original source. Each entry explains what the source supports and which material was checked.</p>
+      </div>
 
-      <section class="reference-list" aria-label="Annotated references">
-        <article><h2>Terms used in the guidance</h2><p>PRISMA means Preferred Reporting Items for Systematic reviews and Meta-Analyses; PRISMA-S concerns searching, and PRISMA-ScR concerns scoping reviews. PRESS means Peer Review of Electronic Search Strategies. JBI and Cochrane publish evidence-synthesis methods. GRADE means Grading of Recommendations Assessment, Development and Evaluation. PICO, PCC, SPIDER, and CMO are explained on the review-types page. A record is a database entry, a report is a document, and a study is an investigation.</p><p>Checked October 20, 2026. Abstract-only appraisal is identified below; source guidance does not validate this app. The 2025 ASReview paper concerns version 2; its repository currently advertises version 3.</p></article>
-        <article id="pmid-33499930"><h2>PRISMA-S: an extension to the PRISMA Statement for Reporting Literature Searches in Systematic Reviews.</h2><p>Melissa L Rethlefsen et al. (2021). PRISMA-S: an extension to the PRISMA Statement for Reporting Literature Searches in Systematic Reviews. Systematic reviews, 10(1), 39. DOI: 10.1186/s13643-020-01542-z. PMID: 33499930.</p><p>PRISMA-S specifies search-reporting items; it does not validate a search or this app.</p><p>Access: abstract. Current appraisal used the PubMed abstract, not the full article or supplements. Consensus reporting guideline, not a performance trial.</p><a href="https://doi.org/10.1186/s13643-020-01542-z">Read the source</a></article>
-        <article id="pmid-40926967"><h2>ASReview LAB v.2: Open-source text screening with multiple agents and a crowd of experts.</h2><p>Jonathan de Bruin et al. (2025). ASReview LAB v.2: Open-source text screening with multiple agents and a crowd of experts. Patterns (New York, N.Y.), 6(7), 101318. DOI: 10.1016/j.patter.2025.101318. PMID: 40926967.</p><p>ASReview LAB v.2 describes model-assisted collaborative text screening.</p><p>Access: abstract. Current appraisal used the PubMed abstract, not the full article or supplements. Version 2 paper is historical context; current repository advertises version 3. No performance inheritance.</p><a href="https://doi.org/10.1016/j.patter.2025.101318">Read the source</a></article>
-        <article id="pmid-33782057"><h2>The PRISMA 2020 statement: an updated guideline for reporting systematic reviews.</h2><p>Matthew J Page et al. (2021). The PRISMA 2020 statement: an updated guideline for reporting systematic reviews. BMJ (Clinical research ed.), 372, n71. DOI: 10.1136/bmj.n71. PMID: 33782057.</p><p>PRISMA 2020 is reporting guidance, with checklists and flow diagrams.</p><p>Access: abstract. Current appraisal used the PubMed abstract, not the full article or supplements. Reporting completeness alone does not establish unbiased review conduct.</p><a href="https://doi.org/10.1136/bmj.n71">Read the source</a></article>
-        <article id="pmid-30178033"><h2>PRISMA Extension for Scoping Reviews (PRISMA-ScR): Checklist and Explanation.</h2><p>Andrea C Tricco et al. (2018). PRISMA Extension for Scoping Reviews (PRISMA-ScR): Checklist and Explanation. Annals of internal medicine, 169(7), 467-473. DOI: 10.7326/M18-0850. PMID: 30178033.</p><p>PRISMA-ScR provides 20 essential and two optional scoping-review reporting items.</p><p>Access: abstract. Current appraisal used the PubMed abstract, not the full article or supplements. Reporting guidance is not a substitute for a scoping-review method.</p><a href="https://doi.org/10.7326/M18-0850">Read the source</a></article>
-        <article id="pmid-27005575"><h2>PRESS Peer Review of Electronic Search Strategies: 2015 Guideline Statement.</h2><p>Jessie McGowan et al. (2016). PRESS Peer Review of Electronic Search Strategies: 2015 Guideline Statement. Journal of clinical epidemiology, 75, 40-6. DOI: 10.1016/j.jclinepi.2016.01.021. PMID: 27005575.</p><p>PRESS recommends structured peer review of strategy concepts, operators, vocabulary, syntax and limits.</p><p>Access: abstract. Current appraisal used the PubMed abstract, not the full article or supplements. No validation of the project’s limited structural scanner.</p><a href="https://doi.org/10.1016/j.jclinepi.2016.01.021">Read the source</a></article>
-        <article id="pmid-38052277"><h2>Systematic review search strategies are poorly reported and not reproducible: a cross-sectional metaresearch study.</h2><p>Melissa L Rethlefsen et al. (2024). Systematic review search strategies are poorly reported and not reproducible: a cross-sectional metaresearch study. Journal of clinical epidemiology, 166, 111229. DOI: 10.1016/j.jclinepi.2023.111229. PMID: 38052277.</p><p>Searches in a sampled set of reviews often lacked reporting detail or were not reproducible under the study definition.</p><p>Access: abstract. Current appraisal used the PubMed abstract, not the full article or supplements. One review sample and operational definition; no estimate of Review Compass effectiveness.</p><a href="https://doi.org/10.1016/j.jclinepi.2023.111229">Read the source</a></article>
-        <article id="pmid-39176233"><h2>Searching and reporting in Campbell Collaboration systematic reviews: A systematic assessment of current methods.</h2><p>Sarah Young et al. (2024). Searching and reporting in Campbell Collaboration systematic reviews: A systematic assessment of current methods. Campbell systematic reviews, 20(3), e1432. DOI: 10.1002/cl2.1432. PMID: 39176233.</p><p>Reporting of search methods varied among 111 Campbell reviews.</p><p>Access: abstract. Current appraisal used the PubMed abstract, not the full article or supplements. Collection-specific assessment; reporting is not retrieval sensitivity or precision.</p><a href="https://doi.org/10.1002/cl2.1432">Read the source</a></article>
-        <article id="pmid-38911529"><h2>Searches as data: archiving and sharing search strategies using an institutional data repository.</h2><p>Alisa B Rod, Jill T Boruff (2024). Searches as data: archiving and sharing search strategies using an institutional data repository. Journal of the Medical Library Association : JMLA, 112(1), 42-47. DOI: 10.5195/jmla.2024.1791. PMID: 38911529.</p><p>An institutional case describes archiving searches with metadata.</p><p>Access: abstract. Current appraisal used the PubMed abstract, not the full article or supplements. Single institutional workflow, not causal evidence of benefit from this recorder.</p><a href="https://doi.org/10.5195/jmla.2024.1791">Read the source</a></article>
-        <article id="pmid-33076832"><h2>Development, testing and use of data extraction forms in systematic reviews: a review of methodological guidance.</h2><p>Roland Brian Büchter, Alina Weise, Dawid Pieper (2020). Development, testing and use of data extraction forms in systematic reviews: a review of methodological guidance. BMC medical research methodology, 20(1), 259. DOI: 10.1186/s12874-020-01143-3. PMID: 33076832.</p><p>A review of 25 guidance documents describes recommendations for tailored forms, instructions, piloting and multiple extractors.</p><p>Access: abstract. Current appraisal used the PubMed abstract, not the full article or supplements. Counts summarize recommendations, not evidence that a particular form prevents errors.</p><a href="https://doi.org/10.1186/s12874-020-01143-3">Read the source</a></article>
-        <article id="pmid-31019390"><h2>Errors in search strategies used in systematic reviews and their effects on information retrieval.</h2><p>José Antonio Salvador-Oliván, Gonzalo Marco-Cuenca, Rosario Arquero-Avilés (2019). Errors in search strategies used in systematic reviews and their effects on information retrieval. Journal of the Medical Library Association : JMLA, 107(2), 210-221. DOI: 10.5195/jmla.2019.567. PMID: 31019390.</p><p>Search errors were frequent in 137 sampled reviews using MEDLINE/PubMed.</p><p>Access: abstract. Current appraisal used the PubMed abstract, not the full article or supplements. Sample-specific results; cannot infer the project’s recall or error prevention.</p><a href="https://doi.org/10.5195/jmla.2019.567">Read the source</a></article>
-        <article id="pmid-40914296"><h2>Overview of evidence synthesis types and modes.</h2><p>Barbara Nussbaumer-Streit et al. (2025). Overview of evidence synthesis types and modes. Journal of clinical epidemiology, 187, 111970. DOI: 10.1016/j.jclinepi.2025.111970. PMID: 40914296.</p><p>Evidence-synthesis purposes differ; rapid and living approaches are modes that can apply to different synthesis types.</p><p>Access: abstract. Current appraisal used the PubMed abstract, not the full article or supplements. Overview article; used for terminology, not comparative effectiveness.</p><a href="https://doi.org/10.1016/j.jclinepi.2025.111970">Read the source</a></article>
-        <article id="pmid-22829486"><h2>Beyond PICO: the SPIDER tool for qualitative evidence synthesis.</h2><p>Alison Cooke, Debbie Smith, Andrew Booth (2012). Beyond PICO: the SPIDER tool for qualitative evidence synthesis. Qualitative health research, 22(10), 1435-43. DOI: 10.1177/1049732312452938. PMID: 22829486.</p><p>SPIDER names Sample, Phenomenon of Interest, Design, Evaluation and Research type.</p><p>Access: abstract. Current appraisal used the PubMed abstract, not the full article or supplements. The original paper explicitly calls for wider refinement and testing; no universally best framework is established.</p><a href="https://doi.org/10.1177/1049732312452938">Read the source</a></article>
-        <article id="pmid-16268861"><h2>The integrative review: updated methodology.</h2><p>Robin Whittemore, Kathleen Knafl (2005). The integrative review: updated methodology. Journal of advanced nursing, 52(5), 546-53. DOI: 10.1111/j.1365-2648.2005.03621.x. PMID: 16268861.</p><p>Integrative reviews may combine diverse empirical and theoretical material.</p><p>Access: abstract. Current appraisal used the PubMed abstract, not the full article or supplements. Methods proposal in a nursing context; no mandatory PCC frame is established.</p><a href="https://doi.org/10.1111/j.1365-2648.2005.03621.x">Read the source</a></article>
-        <article id="pmid-23360677"><h2>RAMESES publication standards: realist syntheses.</h2><p>Geoff Wong et al. (2013). RAMESES publication standards: realist syntheses. BMC medicine, 11, 21. DOI: 10.1186/1741-7015-11-21. PMID: 23360677.</p><p>Realist synthesis develops explanations about context, mechanisms and outcomes; RAMESES supplies reporting standards.</p><p>Access: abstract. Current appraisal used the PubMed abstract, not the full article or supplements. Reporting standards, not evidence that a short CMO prompt performs a realist synthesis.</p><a href="https://doi.org/10.1186/1741-7015-11-21">Read the source</a></article>
-        <article id="cochrane-05"><h2>Chapter 5: Collecting data</h2><p>Li T, Higgins JPT, Deeks JJ (2024). Chapter 5: Collecting data 6.5.</p><p>Studies and reports are distinct; extraction should retain their relationships. Structured, piloted forms and planned handling of disagreements support transparent extraction.</p><p>Access: official documentation. Chapter last updated October 2019; handbook citation is version 6.5 (2024). Guidance does not evaluate either project.</p><a href="https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-05">Read the source</a></article>
-        <article id="cochrane-14"><h2>Chapter 14: Completing Summary of findings tables and grading the certainty of the evidence</h2><p>Schünemann HJ et al. (2024). Chapter 14: Completing Summary of findings tables and grading the certainty of the evidence 6.5.</p><p>GRADE evaluates certainty by outcome across a body of evidence; populated cells do not establish certainty.</p><p>Access: official documentation. Chapter last updated August 2023; guidance is for intervention evidence, not a software quality score.</p><a href="https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-14">Read the source</a></article>
-        <article id="asreview-repository"><h2>ASReview LAB repository</h2><p>ASReview developers (date not specified). ASReview LAB repository README accessed 2026-10-20.</p><p>The project implements model-assisted prioritization using human screening labels.</p><p>Access: official documentation. Repository README advertised version 3 when checked; the cited 2025 paper evaluates version 2. No code or performance is transferred to these projects.</p><a href="https://github.com/asreview/asreview">Read the source</a></article>
-        <article id="cochrane-02"><h2>Chapter 2: Determining the scope of the review and the questions it will address</h2><p>Thomas J et al. (2024). Chapter 2: Determining the scope of the review and the questions it will address 6.5.</p><p>Systematic reviews can have broad or narrow questions; purpose and feasibility guide scope.</p><p>Access: official documentation. Chapter updated August 2023.</p><a href="https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-02">Read the source</a></article>
-        <article id="cochrane-03"><h2>Chapter 3: Defining the criteria for including studies and how they will be grouped for the synthesis</h2><p>McKenzie JE et al. (2024). Chapter 3: Defining the criteria for including studies and how they will be grouped for the synthesis 6.5.</p><p>Plan eligibility and synthesis together; outcome reporting should not routinely be an inclusion requirement.</p><p>Access: official documentation. Chapter updated August 2023; context is intervention reviews.</p><a href="https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-03">Read the source</a></article>
-        <article id="cochrane-04"><h2>Chapter 4: Searching for and selecting studies</h2><p>Lefebvre C et al. (2025). Chapter 4: Searching for and selecting studies 6.5.1.</p><p>Use appropriate information sources, text terms and subject headings, and retain search details; consult an information specialist.</p><p>Access: official documentation. Chapter updated March 2025; handbook citation is 6.5.1, unlike several other chapters.</p><a href="https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-04">Read the source</a></article>
-        <article id="cochrane-08"><h2>Chapter 8: Assessing risk of bias in a randomized trial</h2><p>Higgins JPT et al. (2024). Chapter 8: Assessing risk of bias in a randomized trial 6.5.</p><p>RoB 2 assesses specific randomized-trial results using domain judgments and written reasons.</p><p>Access: official documentation. Chapter updated October 2019; not an appraisal tool for every study design.</p><a href="https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-08">Read the source</a></article>
-        <article id="cochrane-10"><h2>Chapter 10: Analysing data and undertaking meta-analyses</h2><p>Deeks JJ et al. (2024). Chapter 10: Analysing data and undertaking meta-analyses 6.5.</p><p>Meta-analysis statistically combines results; compatibility, bias and heterogeneity require judgment.</p><p>Access: official documentation. Chapter updated November 2024; the app performs no meta-analysis.</p><a href="https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-10">Read the source</a></article>
-        <article id="cochrane-handbook"><h2>Cochrane Handbook for Systematic Reviews of Interventions</h2><p>Cochrane (date not specified). Cochrane Handbook for Systematic Reviews of Interventions</p><p>Entry point for chapter-specific intervention-review guidance.</p><p>Access: official documentation. Consult chapter-specific versions above rather than assigning one date to every chapter.</p><a href="https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current">Read the source</a></article>
-        <article id="prisma-2020-site"><h2>PRISMA 2020 resources</h2><p>PRISMA Executive (date not specified). PRISMA 2020 resources</p><p>Official site provides checklists, flow templates and links to the statement and explanation.</p><p>Access: official documentation. </p><a href="https://www.prisma-statement.org/prisma-2020">Read the source</a></article>
-        <article id="prisma-search-site"><h2>PRISMA-Search resources</h2><p>PRISMA Executive (date not specified). PRISMA-Search resources</p><p>Official page links the 2021 PRISMA-S statement and search-reporting resources.</p><p>Access: official documentation. </p><a href="https://www.prisma-statement.org/prisma-search">Read the source</a></article>
-        <article id="prisma-scr-site"><h2>PRISMA-Scoping Reviews resources</h2><p>PRISMA Executive (date not specified). PRISMA-Scoping Reviews resources</p><p>Official site provides the 2018 extension and scoping-review checklist.</p><p>Access: official documentation. </p><a href="https://www.prisma-statement.org/scoping">Read the source</a></article>
-        <article id="jbi-online"><h2>JBI Manual for Evidence Synthesis</h2><p>JBI (date not specified). JBI Manual for Evidence Synthesis Online manual accessed 2026-10-20.</p><p>JBI covers multiple forms of evidence synthesis; online chapters can change between PDF editions.</p><p>Access: official documentation. Only the overview and cited question section were inspected in this review.</p><a href="https://jbi-global.atlassian.net/wiki/spaces/MANUAL/overview">Read the source</a></article>
-        <article id="jbi-question"><h2>10.2.3 Defining and aligning the objective/s and question/s</h2><p>JBI; page attributed to Carolyn Phillips (date not specified). 10.2.3 Defining and aligning the objective/s and question/s</p><p>JBI suggests PCC for scoping questions and aligning objectives, questions and methods.</p><p>Access: official documentation. Page displays Aug 27 without a year; no publication year is inferred.</p><a href="https://jbi-global.atlassian.net/wiki/spaces/MANUAL/pages/355862687/10.2.3+Defining+and+aligning+the+objective+s+and+question+s">Read the source</a></article>
-        <article id="pubmed-help"><h2>PubMed User Guide</h2><p>National Library of Medicine (2026). PubMed User Guide Updated 2026-09-30.</p><p>Phrase, field-tag and automatic term-mapping behavior is platform-specific.</p><p>Access: official documentation. Relevant search sections inspected; guide updated September 30, 2026.</p><a href="https://pubmed.ncbi.nlm.nih.gov/help/">Read the source</a></article>
-        <article id="prov-o"><h2>PROV-O: The PROV Ontology</h2><p>Lebo T, Sahoo S, McGuinness D, editors; W3C (2013). PROV-O: The PROV Ontology W3C Recommendation 2013-04-30.</p><p>wasRevisionOf represents a revision relation between entities.</p><p>Access: official documentation. Custom JSON is not RDF or a PROV-O implementation; a relation alone does not authenticate history.</p><a href="https://www.w3.org/TR/2013/REC-prov-o-20130430/">Read the source</a></article>
-        <article id="cochrane-rapid"><h2>Cochrane rapid review methods guidance</h2><p>Cochrane Rapid Reviews Methods Group (2024). Cochrane rapid review methods guidance</p><p>Links updated guidance for rapid reviews of effectiveness.</p><p>Access: official documentation. Guidance is specific to review purpose; rapid is not a license to omit unreported steps.</p><a href="https://methods.cochrane.org/rapidreviews/cochrane-rr-methods">Read the source</a></article>
-        <article id="rapid-2024"><h2>Updated recommendations for the Cochrane rapid review methods guidance for rapid reviews of effectiveness</h2><p>Garritty C et al. (2024). Updated recommendations for the Cochrane rapid review methods guidance for rapid reviews of effectiveness BMJ, 384, e076335. DOI: 10.1136/bmj-2023-076335. PMID: 38320771.</p><p>Current official rapid-review resource points to this guidance.</p><p>Access: metadata only. PubMed metadata and official resource inspected; no PubMed abstract was available and the full paper was not read.</p><a href="https://doi.org/10.1136/bmj-2023-076335">Read the source</a></article>
-      </section>
+      <div class="source-layout">
+        <aside aria-label="Find references">
+          <div class="source-tools">
+            <div id="source-filter" hidden>
+              <label for="source-query">Search references</label>
+              <div class="query-row">
+                <input type="search" id="source-query" placeholder="Name, term or DOI" autocomplete="off" spellcheck="false">
+                <button type="button" id="source-reset">Clear</button>
+              </div>
+              <p role="status" id="source-count"></p>
+            </div>
+            <nav class="topic-index" aria-label="Review tasks">
+        <!-- topics:start -->
+          <a href="#questions">Question and scope <span>6</span></a>
+          <a href="#designs">Review designs <span>5</span></a>
+          <a href="#search">Search strategies <span>8</span></a>
+          <a href="#screening">Screening and extraction <span>4</span></a>
+          <a href="#synthesis">Bias and synthesis <span>3</span></a>
+          <a href="#reporting">Reporting checklists <span>6</span></a>
+        <!-- topics:end -->
+            </nav>
+            <details class="source-glossary">
+              <summary>Terms in this guide</summary>
+              <p>A <strong>record</strong> is a database entry. A <strong>report</strong> describes a study. One study can have several reports.</p>
+              <p><strong>PRISMA</strong> stands for Preferred Reporting Items for Systematic Reviews and Meta-Analyses. PRISMA-S covers searches and PRISMA-ScR covers scoping reviews.</p>
+              <p><strong>PRESS</strong> stands for Peer Review of Electronic Search Strategies. <strong>GRADE</strong> stands for Grading of Recommendations Assessment, Development and Evaluation.</p>
+              <a href="./review-types.html">Compare question frameworks</a>
+            </details>
+          </div>
+        </aside>
+        <div class="source-results">
+          <p id="source-empty" hidden>Try an author’s surname, a shorter phrase or a different topic. Clear the search to restore every source.</p>
+        <!-- entries:start -->
+          <section id="questions" tabindex="-1" data-topic aria-labelledby="questions-heading">
+            <h2 id="questions-heading">Question and scope</h2>
+            <article id="pmid-40914296" tabindex="-1" data-source>
+              <p class="source-credit">Barbara Nussbaumer-Streit et al. (2025) · Journal of clinical epidemiology, 187, 111970</p>
+              <h3><a href="https://doi.org/10.1016/j.jclinepi.2025.111970">Overview of evidence synthesis types and modes.</a></h3>
+              <p>A review’s purpose informs the choice of synthesis. Rapid and living approaches can apply to several types of synthesis.</p>
+              <p class="source-note">Use this overview to compare terminology and purpose. It does not rank methods by effectiveness.</p>
+              <p class="source-record">Checked 2026-12-11 · Abstract · <a href="https://pubmed.ncbi.nlm.nih.gov/40914296/">PMID 40914296</a></p>
+            </article>
+            <article id="cochrane-handbook" tabindex="-1" data-source>
+              <p class="source-credit">Cochrane</p>
+              <h3><a href="https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current">Cochrane Handbook for Systematic Reviews of Interventions</a></h3>
+              <p>Start here for guidance on intervention reviews and links to the individual handbook chapters.</p>
+              <p class="source-note">The chapters have different update dates. Use the citation supplied with each chapter.</p>
+              <p class="source-record">Checked 2026-12-11 · Official documentation</p>
+            </article>
+            <article id="cochrane-02" tabindex="-1" data-source>
+              <p class="source-credit">Thomas J et al. (2024) · Handbook 6.5</p>
+              <h3><a href="https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-02">Chapter 2: Determining the scope of the review and the questions it will address</a></h3>
+              <p>Choose the scope of an intervention review by considering its purpose and feasibility. A systematic question can be broad or narrow.</p>
+              <p class="source-note">Chapter updated in August 2023.</p>
+              <p class="source-record">Checked 2026-12-11 · Official documentation</p>
+            </article>
+            <article id="cochrane-03" tabindex="-1" data-source>
+              <p class="source-credit">McKenzie JE et al. (2024) · Handbook 6.5</p>
+              <h3><a href="https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-03">Chapter 3: Defining the criteria for including studies and how they will be grouped for the synthesis</a></h3>
+              <p>Plan eligibility alongside the comparisons you intend to make. A missing outcome in a report is generally insufficient reason to exclude an otherwise eligible study.</p>
+              <p class="source-note">Chapter updated in August 2023. This advice concerns intervention reviews.</p>
+              <p class="source-record">Checked 2026-12-11 · Official documentation</p>
+            </article>
+            <article id="jbi-online" tabindex="-1" data-source>
+              <p class="source-credit">JBI</p>
+              <h3><a href="https://jbi-global.atlassian.net/wiki/spaces/MANUAL/overview">JBI Manual for Evidence Synthesis</a></h3>
+              <p>The manual organizes its guidance by the kind of evidence synthesis the team plans to conduct.</p>
+              <p class="source-note">The check covered the overview and the section on scoping questions.</p>
+              <p class="source-record">Checked 2026-12-11 · Official documentation</p>
+            </article>
+            <article id="jbi-question" tabindex="-1" data-source>
+              <p class="source-credit">JBI (page attributed to Carolyn Phillips)</p>
+              <h3><a href="https://jbi-global.atlassian.net/wiki/spaces/MANUAL/pages/355862687/10.2.3+Defining+and+aligning+the+objective+s+and+question+s">10.2.3 Defining and aligning the objective/s and question/s</a></h3>
+              <p>JBI suggests population, concept and context (PCC) for scoping questions. Adapt the framework to the objective.</p>
+              <p class="source-note">The page displays an August 27 update without a year.</p>
+              <p class="source-record">Checked 2026-12-11 · Official documentation</p>
+            </article>
+            <a class="return-link" href="#sources">Back to topics ↑</a>
+          </section>
+          <section id="designs" tabindex="-1" data-topic aria-labelledby="designs-heading">
+            <h2 id="designs-heading">Review designs</h2>
+            <article id="pmid-22829486" tabindex="-1" data-source>
+              <p class="source-credit">Alison Cooke, Debbie Smith, Andrew Booth (2012) · Qualitative health research, 22(10), 1435–43</p>
+              <h3><a href="https://doi.org/10.1177/1049732312452938">Beyond PICO: the SPIDER tool for qualitative evidence synthesis.</a></h3>
+              <p>SPIDER frames a question around the sample, phenomenon of interest, design, evaluation and research type.</p>
+              <p class="source-note">The authors call for further testing of this framework for qualitative and mixed methods research.</p>
+              <p class="source-record">Checked 2026-12-11 · Abstract · <a href="https://pubmed.ncbi.nlm.nih.gov/22829486/">PMID 22829486</a></p>
+            </article>
+            <article id="pmid-16268861" tabindex="-1" data-source>
+              <p class="source-credit">Robin Whittemore, Kathleen Knafl (2005) · Journal of advanced nursing, 52(5), 546–53</p>
+              <h3><a href="https://doi.org/10.1111/j.1365-2648.2005.03621.x">The integrative review: updated methodology.</a></h3>
+              <p>An integrative review can bring empirical studies and theoretical work together.</p>
+              <p class="source-note">The authors propose a method in the context of nursing research.</p>
+              <p class="source-record">Checked 2026-12-11 · Abstract · <a href="https://pubmed.ncbi.nlm.nih.gov/16268861/">PMID 16268861</a></p>
+            </article>
+            <article id="pmid-23360677" tabindex="-1" data-source>
+              <p class="source-credit">Geoff Wong et al. (2013) · BMC medicine, 11, 21</p>
+              <h3><a href="https://doi.org/10.1186/1741-7015-11-21">RAMESES publication standards: realist syntheses.</a></h3>
+              <p>The RAMESES standards describe what to report in a realist synthesis.</p>
+              <p class="source-note">The standards address reporting. Filling in a short planning prompt cannot establish that a realist synthesis has been conducted.</p>
+              <p class="source-record">Checked 2026-12-11 · Abstract · <a href="https://pubmed.ncbi.nlm.nih.gov/23360677/">PMID 23360677</a></p>
+            </article>
+            <article id="cochrane-rapid" tabindex="-1" data-source>
+              <p class="source-credit">Cochrane Rapid Reviews Methods Group (2024)</p>
+              <h3><a href="https://methods.cochrane.org/rapidreviews/cochrane-rr-methods">Cochrane rapid review methods guidance</a></h3>
+              <p>The Cochrane Rapid Reviews Methods Group links its updated guidance for rapid reviews of effectiveness.</p>
+              <p class="source-note">Check whether this scope fits the review question before applying the guidance.</p>
+              <p class="source-record">Checked 2026-12-11 · Official documentation</p>
+            </article>
+            <article id="rapid-2024" tabindex="-1" data-source>
+              <p class="source-credit">Chantelle Garritty et al. (2024) · BMJ, 384, e076335</p>
+              <h3><a href="https://doi.org/10.1136/bmj-2023-076335">Updated recommendations for the Cochrane rapid review methods guidance for rapid reviews of effectiveness.</a></h3>
+              <p>The Cochrane Rapid Reviews Methods Group lists this 2024 article as its updated guidance on rapid reviews of effectiveness.</p>
+              <p class="source-note">PubMed supplied a citation without an abstract. This entry relies on the citation and the methods group’s page. The full paper was not assessed.</p>
+              <p class="source-record">Checked 2026-12-11 · Citation only · <a href="https://pubmed.ncbi.nlm.nih.gov/38320771/">PMID 38320771</a></p>
+            </article>
+            <a class="return-link" href="#sources">Back to topics ↑</a>
+          </section>
+          <section id="search" tabindex="-1" data-topic aria-labelledby="search-heading">
+            <h2 id="search-heading">Search strategies</h2>
+            <article id="cochrane-04" tabindex="-1" data-source>
+              <p class="source-credit">Lefebvre C et al. (2025) · Handbook 6.5.1</p>
+              <h3><a href="https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-04">Chapter 4: Searching for and selecting studies</a></h3>
+              <p>Select relevant information sources, combine subject headings with free text and arrange peer review of the strategy before running it.</p>
+              <p class="source-note">Chapter updated in March 2025. The recommended citation uses version 6.5.1.</p>
+              <p class="source-record">Checked 2026-12-11 · Official documentation</p>
+            </article>
+            <article id="pmid-27005575" tabindex="-1" data-source>
+              <p class="source-credit">Jessie McGowan et al. (2016) · Journal of clinical epidemiology, 75, 40–6</p>
+              <h3><a href="https://doi.org/10.1016/j.jclinepi.2016.01.021">PRESS Peer Review of Electronic Search Strategies: 2015 Guideline Statement.</a></h3>
+              <p>PRESS guides peer review of search concepts, operators, subject headings, text words, syntax and filters.</p>
+              <p class="source-note">The planner checks only a subset of structural issues. A specialist still needs to review the strategy.</p>
+              <p class="source-record">Checked 2026-12-11 · Abstract · <a href="https://pubmed.ncbi.nlm.nih.gov/27005575/">PMID 27005575</a></p>
+            </article>
+            <article id="pubmed-help" tabindex="-1" data-source>
+              <p class="source-credit">National Library of Medicine (2026) · Updated 2026-09-30</p>
+              <h3><a href="https://pubmed.ncbi.nlm.nih.gov/help/">PubMed User Guide</a></h3>
+              <p>Consult the PubMed guide before choosing field tags or phrase searches. These choices can change how PubMed maps terms.</p>
+              <p class="source-note">The guide lists September 30, 2026 as its last update.</p>
+              <p class="source-record">Checked 2026-12-11 · Official documentation</p>
+            </article>
+            <article id="pmid-31019390" tabindex="-1" data-source>
+              <p class="source-credit">José Antonio Salvador-Oliván, Gonzalo Marco-Cuenca, Rosario Arquero-Avilés (2019) · Journal of the Medical Library Association : JMLA, 107(2), 210–221</p>
+              <h3><a href="https://doi.org/10.5195/jmla.2019.567">Errors in search strategies used in systematic reviews and their effects on information retrieval.</a></h3>
+              <p>In a sample of 137 systematic reviews, the authors checked MEDLINE/PubMed search strategies for ten kinds of errors.</p>
+              <p class="source-note">The results belong to the sampled searches. They do not estimate the planner’s error detection rate.</p>
+              <p class="source-record">Checked 2026-12-11 · Abstract · <a href="https://pubmed.ncbi.nlm.nih.gov/31019390/">PMID 31019390</a></p>
+            </article>
+            <article id="pmid-38052277" tabindex="-1" data-source>
+              <p class="source-credit">Melissa L Rethlefsen et al. (2024) · Journal of clinical epidemiology, 166, 111229</p>
+              <h3><a href="https://doi.org/10.1016/j.jclinepi.2023.111229">Systematic review search strategies are poorly reported and not reproducible: a cross-sectional metaresearch study.</a></h3>
+              <p>Across 453 searches in 100 reviews, 22 searches reported all six items the authors assessed. The team reproduced 47 result counts within 10% of the original count.</p>
+              <p class="source-note">Similar totals need not represent the same records. These counts describe this study’s sample.</p>
+              <p class="source-record">Checked 2026-12-11 · Abstract · <a href="https://pubmed.ncbi.nlm.nih.gov/38052277/">PMID 38052277</a></p>
+            </article>
+            <article id="pmid-39176233" tabindex="-1" data-source>
+              <p class="source-credit">Sarah Young et al. (2024) · Campbell systematic reviews, 20(3), e1432</p>
+              <h3><a href="https://doi.org/10.1002/cl2.1432">Searching and reporting in Campbell Collaboration systematic reviews: A systematic assessment of current methods.</a></h3>
+              <p>The authors compared how 111 Campbell reviews searched for evidence and documented their methods.</p>
+              <p class="source-note">Differences in reporting do not tell us the proportion of relevant studies retrieved.</p>
+              <p class="source-record">Checked 2026-12-11 · Abstract · <a href="https://pubmed.ncbi.nlm.nih.gov/39176233/">PMID 39176233</a></p>
+            </article>
+            <article id="pmid-38911529" tabindex="-1" data-source>
+              <p class="source-credit">Alisa B Rod, Jill T Boruff (2024) · Journal of the Medical Library Association : JMLA, 112(1), 42–47</p>
+              <h3><a href="https://doi.org/10.5195/jmla.2024.1791">Searches as data: archiving and sharing search strategies using an institutional data repository.</a></h3>
+              <p>The case study describes how one library stored searches in an institutional repository and made them discoverable using metadata.</p>
+              <p class="source-note">This is one institution’s workflow. The study did not test the Review Compass recorder.</p>
+              <p class="source-record">Checked 2026-12-11 · Abstract · <a href="https://pubmed.ncbi.nlm.nih.gov/38911529/">PMID 38911529</a></p>
+            </article>
+            <article id="prov-o" tabindex="-1" data-source>
+              <p class="source-credit">Lebo T, Sahoo S, McGuinness D, editors (W3C) (2013) · W3C Recommendation 2013-04-30</p>
+              <h3><a href="https://www.w3.org/TR/2013/REC-prov-o-20130430/">PROV-O: The PROV Ontology</a></h3>
+              <p>The property wasRevisionOf describes the relationship between a revision and its source.</p>
+              <p class="source-note">The planner stores its own JSON history. It does not implement PROV-O or authenticate the history.</p>
+              <p class="source-record">Checked 2026-12-11 · Official documentation</p>
+            </article>
+            <a class="return-link" href="#sources">Back to topics ↑</a>
+          </section>
+          <section id="screening" tabindex="-1" data-topic aria-labelledby="screening-heading">
+            <h2 id="screening-heading">Screening and extraction</h2>
+            <article id="cochrane-05" tabindex="-1" data-source>
+              <p class="source-credit">Li T, Higgins JP, Deeks JJ (2024) · Handbook 6.5</p>
+              <h3><a href="https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-05">Chapter 5: Collecting data</a></h3>
+              <p>Link reports that describe the same study. Pilot the collection form and decide how reviewers will resolve discrepancies.</p>
+              <p class="source-note">Chapter updated in October 2019. The handbook’s recommended citation uses 2024.</p>
+              <p class="source-record">Checked 2026-12-11 · Official documentation</p>
+            </article>
+            <article id="pmid-33076832" tabindex="-1" data-source>
+              <p class="source-credit">Roland Brian Büchter, Alina Weise, Dawid Pieper (2020) · BMC medical research methodology, 20(1), 259</p>
+              <h3><a href="https://doi.org/10.1186/s12874-020-01143-3">Development, testing and use of data extraction forms in systematic reviews: a review of methodological guidance.</a></h3>
+              <p>The authors examined 25 guidance documents. Common recommendations included adapting a collection form to the review, writing instructions and piloting the form.</p>
+              <p class="source-note">The study counted recommendations. It did not test whether any one form prevents errors.</p>
+              <p class="source-record">Checked 2026-12-11 · Abstract · <a href="https://pubmed.ncbi.nlm.nih.gov/33076832/">PMID 33076832</a></p>
+            </article>
+            <article id="pmid-40926967" tabindex="-1" data-source>
+              <p class="source-credit">Jonathan de Bruin et al. (2025) · Patterns (New York, N.Y.), 6(7), 101318</p>
+              <h3><a href="https://doi.org/10.1016/j.patter.2025.101318">ASReview LAB v.2: Open-source text screening with multiple agents and a crowd of experts.</a></h3>
+              <p>The authors describe how multiple reviewers can screen records collaboratively with a shared model in ASReview LAB v.2.</p>
+              <p class="source-note">The findings concern version 2 of ASReview. They do not establish how Review Compass performs.</p>
+              <p class="source-record">Checked 2026-12-11 · Abstract · <a href="https://pubmed.ncbi.nlm.nih.gov/40926967/">PMID 40926967</a></p>
+            </article>
+            <article id="asreview-repository" tabindex="-1" data-source>
+              <p class="source-credit">ASReview developers</p>
+              <h3><a href="https://github.com/asreview/asreview">ASReview LAB repository</a></h3>
+              <p>The ASReview project describes how it uses reviewer labels to prioritize records for screening.</p>
+              <p class="source-note">The repository described version 3 when checked. The linked 2025 article covers version 2.</p>
+              <p class="source-record">Checked 2026-12-11 · Official documentation</p>
+            </article>
+            <a class="return-link" href="#sources">Back to topics ↑</a>
+          </section>
+          <section id="synthesis" tabindex="-1" data-topic aria-labelledby="synthesis-heading">
+            <h2 id="synthesis-heading">Bias and synthesis</h2>
+            <article id="cochrane-08" tabindex="-1" data-source>
+              <p class="source-credit">Higgins JP et al. (2024) · Handbook 6.5</p>
+              <h3><a href="https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-08">Chapter 8: Assessing risk of bias in a randomized trial</a></h3>
+              <p>Use RoB 2 to assess a particular result from a randomized trial. Explain the basis for each domain judgment.</p>
+              <p class="source-note">Chapter updated in October 2019. Other study designs may need a different tool.</p>
+              <p class="source-record">Checked 2026-12-11 · Official documentation</p>
+            </article>
+            <article id="cochrane-10" tabindex="-1" data-source>
+              <p class="source-credit">Deeks JJ, Higgins JP, Altman DG, McKenzie JE, Veroniki AA, Simmonds M, editors (2026) · Handbook 6.5.1</p>
+              <h3><a href="https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-10">Chapter 10: Analysing data and undertaking meta-analyses</a></h3>
+              <p>Consider whether a pooled estimate would answer the question. Examine variation across studies and test how influential choices affect the result.</p>
+              <p class="source-note">Chapter updated in November 2026. Review Compass does not calculate a pooled estimate.</p>
+              <p class="source-record">Checked 2026-12-11 · Official documentation</p>
+            </article>
+            <article id="cochrane-14" tabindex="-1" data-source>
+              <p class="source-credit">Schünemann HJ et al. (2024) · Handbook 6.5</p>
+              <h3><a href="https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-14">Chapter 14: Completing Summary of findings tables and grading the certainty of the evidence</a></h3>
+              <p>GRADE considers the certainty of a body of evidence for each outcome. Completing a table alone cannot establish certainty.</p>
+              <p class="source-note">Chapter updated in August 2023. Its focus is intervention evidence.</p>
+              <p class="source-record">Checked 2026-12-11 · Official documentation</p>
+            </article>
+            <a class="return-link" href="#sources">Back to topics ↑</a>
+          </section>
+          <section id="reporting" tabindex="-1" data-topic aria-labelledby="reporting-heading">
+            <h2 id="reporting-heading">Reporting checklists</h2>
+            <article id="pmid-33782057" tabindex="-1" data-source>
+              <p class="source-credit">Matthew J Page et al. (2021) · BMJ (Clinical research ed.), 372, n71</p>
+              <h3><a href="https://doi.org/10.1136/bmj.n71">The PRISMA 2020 statement: an updated guideline for reporting systematic reviews.</a></h3>
+              <p>Use the PRISMA 2020 checklist and flow diagrams to report how records, reports and studies moved through the review.</p>
+              <p class="source-note">A complete report can still describe a review affected by bias.</p>
+              <p class="source-record">Checked 2026-12-11 · Abstract · <a href="https://pubmed.ncbi.nlm.nih.gov/33782057/">PMID 33782057</a></p>
+            </article>
+            <article id="prisma-2020-site" tabindex="-1" data-source>
+              <p class="source-credit">PRISMA Executive</p>
+              <h3><a href="https://www.prisma-statement.org/prisma-2020">PRISMA 2020 resources</a></h3>
+              <p>Find the checklists, flow diagram templates and explanation for PRISMA 2020.</p>
+              <p class="source-record">Checked 2026-12-11 · Official documentation</p>
+            </article>
+            <article id="pmid-33499930" tabindex="-1" data-source>
+              <p class="source-credit">Melissa L Rethlefsen et al. (2021) · Systematic reviews, 10(1), 39</p>
+              <h3><a href="https://doi.org/10.1186/s13643-020-01542-z">PRISMA-S: an extension to the PRISMA Statement for Reporting Literature Searches in Systematic Reviews.</a></h3>
+              <p>PRISMA-S lists 16 items for reporting a search, including where, when and how each source was searched.</p>
+              <p class="source-note">The checklist helps readers inspect the search. It does not measure how many relevant records the search found.</p>
+              <p class="source-note">The full-text check covered the checklist and its explanation.</p>
+              <p class="source-record">Checked 2026-12-11 · Full text · <a href="https://pubmed.ncbi.nlm.nih.gov/33499930/">PMID 33499930</a></p>
+            </article>
+            <article id="prisma-search-site" tabindex="-1" data-source>
+              <p class="source-credit">PRISMA Executive</p>
+              <h3><a href="https://www.prisma-statement.org/prisma-search">PRISMA-Search resources</a></h3>
+              <p>Find the PRISMA-S checklist in editable and printable formats.</p>
+              <p class="source-record">Checked 2026-12-11 · Official documentation</p>
+            </article>
+            <article id="pmid-30178033" tabindex="-1" data-source>
+              <p class="source-credit">Andrea C Tricco et al. (2018) · Annals of internal medicine, 169(7), 467–473</p>
+              <h3><a href="https://doi.org/10.7326/M18-0850">PRISMA Extension for Scoping Reviews (PRISMA-ScR): Checklist and Explanation.</a></h3>
+              <p>PRISMA-ScR gives authors 20 essential and two optional reporting items for scoping reviews.</p>
+              <p class="source-note">The review team still needs to select appropriate methods.</p>
+              <p class="source-record">Checked 2026-12-11 · Abstract · <a href="https://pubmed.ncbi.nlm.nih.gov/30178033/">PMID 30178033</a></p>
+            </article>
+            <article id="prisma-scr-site" tabindex="-1" data-source>
+              <p class="source-credit">PRISMA Executive</p>
+              <h3><a href="https://www.prisma-statement.org/scoping">PRISMA-Scoping Reviews resources</a></h3>
+              <p>Find the PRISMA-ScR checklist and the 2018 guidance for reporting a scoping review.</p>
+              <p class="source-record">Checked 2026-12-11 · Official documentation</p>
+            </article>
+            <a class="return-link" href="#sources">Back to topics ↑</a>
+          </section>
+        <!-- entries:end -->
+        </div>
+      </div>
     </main>
   </body>
 </html>
