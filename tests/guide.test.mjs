@@ -47,3 +47,22 @@ test('each navigation link finds a distinct target on the destination page', () 
     }
   }
 });
+
+test('the worked questions have row headers and link to the corresponding guidance', () => {
+  const page = read(new URL('review-types.html', site));
+  const example = page.match(/<table[^>]+aria-labelledby="frame-title"[^>]*>([\s\S]*?)<\/table>/)[1];
+  const sources = [
+    ['PICO', 'cochrane-02'], ['PCC', 'jbi-question'],
+    ['SPIDER', 'pmid-22829486'], ['CMO', 'pmid-23360677']
+  ];
+  assert.equal((example.match(/scope="col"/g) || []).length, 3);
+  const rows = [...example.matchAll(/<th [^>]*scope="row"[^>]*>([\s\S]*?)<\/tr>/g)];
+  assert.equal(rows.length, sources.length);
+  for (const [index, [name, id]] of sources.entries()) {
+    const row = rows[index][1];
+    assert.ok(row.includes(`href="./references.html#${id}">${name}</a>`));
+    assert.ok(audit.references.some(ref => ref.id === id));
+    assert.equal((row.match(/<td role="cell">/g) || []).length, 2);
+    assert.match(row, /\?<\/td>/);
+  }
+});

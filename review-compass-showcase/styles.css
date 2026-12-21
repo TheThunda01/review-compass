@@ -21,3 +21,59 @@
   outline: 3px solid #175589;
   outline-offset: 2px;
 }
+
+.review-type-grid p b,
+.comparison-table td > span {
+  display: block;
+  color: #545b70;
+  font-size: .8rem;
+  line-height: 1.45;
+  font-weight: 700;
+}
+.review-type-grid p b { margin-bottom: .15rem; }
+#frame-help { max-width: 72ch; margin: .75rem 0 1.5rem; }
+.comparison-table table { min-width: 0; }
+.comparison-table th[scope="row"] {
+  width: 28%;
+  background: #f7f5ff;
+  text-align: left;
+  font-size: 1rem;
+  font-weight: 500;
+}
+.comparison-table th a { color: #47347e; font-weight: 800; text-underline-offset: .2em; }
+.comparison-table th a:focus-visible { outline: 3px solid #175589; outline-offset: 3px; }
+.comparison-table th span { display: block; margin-top: .4rem; font-size: .91rem; }
+.comparison-table td > span { display: none; }
+@media (max-width: 900px) {
+  .comparison-table { border: 0; background: transparent; box-shadow: none; }
+  .comparison-table :is(table, tbody, tr, td, th[scope="row"]) {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+  .comparison-table thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  .comparison-table tr { padding: 0; background: white; border: 1px solid var(--line); border-radius: 16px; }
+  .comparison-table tr + tr { margin-top: 1rem; }
+  .comparison-table th[scope="row"] { border-radius: 16px 16px 0 0; padding: 1rem; }
+  .comparison-table td { padding: .75rem 1rem 1rem; border: 0; }
+  .comparison-table td + td { padding-top: 0; }
+  .comparison-table td::before { content: none; }
+  .comparison-table td > span { display: block; margin-bottom: .25rem; }
+}
+/* A wrapped menu can hide anchor targets and keyboard focus. */
+.site-body main :where([id], a, button, input, select, textarea) {
+  scroll-margin-block-start: 7rem;
+}
+@media (max-width: 1100px), (max-height: 560px) {
+  .site-body .site-header { position: static; }
+  .site-body main :where([id], a, button, input, select, textarea) {
+    scroll-margin-block-start: 1rem;
+  }
+}
