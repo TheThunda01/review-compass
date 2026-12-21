@@ -39,7 +39,9 @@ From the repository root, use Python 3 to serve the static files:
 python -m http.server 8000 --bind 127.0.0.1 --directory review-compass-showcase
 ```
 
-Open <http://127.0.0.1:8000/> and choose **Open the planner**. No Node dependencies need to be installed to use the app.
+Open <http://127.0.0.1:8000/> and choose **Open the planner**. Keep the terminal open while you work. Press Ctrl+C there when you finish. The browser app needs no Node packages.
+
+The local server uses HTTP on this computer. Keep the address on the loopback interface. The [deployment settings](review-compass-showcase/vercel.json) add [automatic HTTPS upgrades](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Content-Security-Policy/upgrade-insecure-requests) for the hosted site. Both versions restrict scripts and styles to the same origin.
 
 1. Enter your review question components and draft eligibility rules.
 2. Inspect the generated search draft and the method prompts. Test the draft against known records in the actual database.

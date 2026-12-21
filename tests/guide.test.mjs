@@ -9,6 +9,25 @@ const site = new URL('review-compass-showcase/', root);
 const read = url => readFileSync(url, 'utf8');
 const audit = JSON.parse(read(new URL('docs/reference-audit.json', root)));
 
+test('local pages keep the resource policy and the deployment adds HTTPS upgrades', () => {
+  const config = JSON.parse(read(new URL('vercel.json', site)));
+  const headers = config.headers.find(rule => rule.source === '/(.*)').headers;
+  const deployed = headers.find(item => item.key === 'Content-Security-Policy').value.split('; ');
+  const upgrade = 'upgrade-insecure-requests';
+  assert.ok(deployed.includes(upgrade));
+  const shared = deployed.filter(rule => rule !== upgrade).sort();
+  for (const directive of ["default-src 'self'", "script-src 'self'", "connect-src 'none'", "form-action 'none'"]) {
+    assert.ok(shared.includes(directive), directive);
+  }
+  for (const file of readdirSync(site).filter(name => name.endsWith('.html'))) {
+    const html = read(new URL(file, site));
+    const policy = html.match(/http-equiv="Content-Security-Policy" content="([^"]+)"/);
+    assert.ok(policy, file);
+    assert.deepEqual(policy[1].split('; ').sort(), shared, file);
+    assert.doesNotMatch(html, /(?:src|href)="http:\/\//i, file);
+  }
+});
+
 test('the annotated bibliography and the browser guide match the source list', () => {
   const render = fileURLToPath(new URL('tools/render-references.mjs', root));
   execFileSync(process.execPath, [render, '--check']);
