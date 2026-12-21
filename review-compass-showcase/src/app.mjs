@@ -24,6 +24,7 @@ import {
   reviewTypeName,
   screenRecord
 } from "./reviewLogic.mjs";
+import { bookmarkTab, fragmentTarget } from "./navigation.mjs";
 
 const STORAGE_KEY = "review-compass-project-v1";
 const RECORD_KEY = "review-compass-record-v1";
@@ -66,7 +67,7 @@ hydrateForm();
 render();
 
 function openLinkedTab() {
-  const tab = document.getElementById(window.location.hash.slice(1));
+  const tab = fragmentTarget(window.location.hash);
   if (!tab?.matches('[role="tab"][data-tab]')) return;
   activateTab(tab.dataset.tab);
   tab.focus({ preventScroll: true });
@@ -102,6 +103,7 @@ document.querySelector(".tab-list").addEventListener("click", (event) => {
   const button = event.target.closest("[data-tab]");
   if (!button) return;
   activateTab(button.dataset.tab);
+  bookmarkTab(button.id);
 });
 
 document.querySelector(".tab-list").addEventListener("keydown", (event) => {
@@ -116,6 +118,7 @@ document.querySelector(".tab-list").addEventListener("keydown", (event) => {
   const nextIndex = getNextTabIndex(event.key, currentIndex, tabs.length);
   const nextTab = tabs[nextIndex];
   activateTab(nextTab.dataset.tab);
+  bookmarkTab(nextTab.id);
   nextTab.focus();
 });
 

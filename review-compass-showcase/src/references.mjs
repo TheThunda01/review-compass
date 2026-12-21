@@ -1,3 +1,5 @@
+import { fragmentTarget } from './navigation.mjs';
+
 // Leave every source and topic link available if scripts are blocked.
 const input = document.querySelector('#source-query');
 const clear = document.querySelector('#source-reset');
@@ -42,7 +44,7 @@ function reset() {
 
 // A bookmark or history entry can refer to a source hidden by a later search.
 function revealTarget() {
-  const target = document.getElementById(location.hash.slice(1));
+  const target = fragmentTarget(location.hash);
   if (target?.closest('[hidden]')) {
     reset();
     target.focus({preventScroll: true});
@@ -54,7 +56,7 @@ input.addEventListener('input', () => {
   filterSources();
   // A new query can hide a previous destination before its hashchange arrives.
   // Retire that fragment without putting search text into the URL or history.
-  if (document.getElementById(location.hash.slice(1))?.closest('[hidden]')) {
+  if (fragmentTarget(location.hash)?.closest('[hidden]')) {
     history.replaceState(history.state, '', location.href.split('#')[0]);
   }
 });
