@@ -18,7 +18,7 @@ The [browser planner](review-compass-showcase/) organizes a question, eligibilit
 
 The [command-line tools](tools/) check the query structure and preserve the exact text, file fingerprints and search details supplied by the operator. A draft keeps an unknown result count as `null`. Neither tool executes a database search or verifies a reported count.
 
-## One topic, four review questions
+### One topic, four review questions
 
 Suppose you want to review appointment reminders. The choice of question changes which studies will be useful. These examples are hypothetical. Follow each framework link to the guidance or paper behind it.
 

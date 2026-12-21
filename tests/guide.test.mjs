@@ -49,6 +49,8 @@ test('each navigation link finds a distinct target on the destination page', () 
 });
 
 test('the worked questions have row headers and link to the corresponding guidance', () => {
+  const guide = read(new URL('README.md', root));
+  assert.match(guide, /^### One topic, four review questions$/m);
   const page = read(new URL('review-types.html', site));
   const example = page.match(/<table[^>]+aria-labelledby="frame-title"[^>]*>([\s\S]*?)<\/table>/)[1];
   const sources = [
@@ -64,7 +66,6 @@ test('the worked questions have row headers and link to the corresponding guidan
     assert.ok(audit.references.some(ref => ref.id === id));
     assert.equal((row.match(/<td role="cell">/g) || []).length, 2);
     const question = row.match(/Example question<\/span>([^<]+\?)<\/td>/)[1];
-    const guide = read(new URL('README.md', root));
     const exampleLine = guide.split('\n').find(line => line.startsWith(`| [${name}](docs/references.md#${id})`));
     assert.ok(exampleLine?.includes(question), `Missing or inconsistent ${name} question in README`);
   }
