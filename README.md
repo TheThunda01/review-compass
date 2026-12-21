@@ -2,7 +2,7 @@
 
 **Plan an evidence review, test the screening counts and export the draft for discussion.**
 
-[View a sample plan](examples/sample-plan.md) · [Run the planner](#quick-start) · [Inspect a search record](examples/search-record.json)
+[Compare question formats](#one-topic-four-review-questions) · [View a sample plan](examples/sample-plan.md) · [Run the planner](#quick-start) · [Inspect a search record](examples/search-record.json)
 
 The sample asks how food insecurity relates to college students’ academic outcomes. Follow the question through a draft PubMed search and see why a matching keyword still leaves the example abstract marked **Needs human review**.
 
@@ -17,6 +17,19 @@ The [background](docs/project-context.md) and [review concepts](docs/biology-and
 The [browser planner](review-compass-showcase/) organizes a question, eligibility criteria, draft searches and extraction fields. It highlights literal keywords and checks the arithmetic of a simplified screening flow. The reviewer decides whether a record qualifies.
 
 The [command-line tools](tools/) check the query structure and preserve the exact text, file fingerprints and search details supplied by the operator. A draft keeps an unknown result count as `null`. Neither tool executes a database search or verifies a reported count.
+
+## One topic, four review questions
+
+Suppose you want to review appointment reminders. The choice of question changes which studies will be useful. These examples are hypothetical. Follow each framework link to the guidance or paper behind it.
+
+| Framework | Example question |
+| --- | --- |
+| [PICO](docs/references.md#cochrane-02) · Population, intervention, comparison, outcome | For adults with clinic appointments, do text reminders change attendance compared with no reminder? |
+| [PCC](docs/references.md#jbi-question) · Population, concept, context | Which reminder systems have researchers studied for adults attending rural clinics? |
+| [SPIDER](docs/references.md#pmid-22829486) · Sample, phenomenon of interest, design, evaluation, research type | In qualitative interviews, how do adults describe the privacy of text reminders for clinic visits? |
+| [CMO](docs/references.md#pmid-23360677) · Context, mechanism, outcome | When travel takes advance planning, how might an early reminder help patients arrange transport and attend an appointment? |
+
+An attendance comparison might answer the first question and leave the privacy question open. Decide what evidence would answer your question before turning the components into search terms.
 
 ## Quick start
 

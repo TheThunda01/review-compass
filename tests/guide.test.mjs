@@ -63,6 +63,9 @@ test('the worked questions have row headers and link to the corresponding guidan
     assert.ok(row.includes(`href="./references.html#${id}">${name}</a>`));
     assert.ok(audit.references.some(ref => ref.id === id));
     assert.equal((row.match(/<td role="cell">/g) || []).length, 2);
-    assert.match(row, /\?<\/td>/);
+    const question = row.match(/Example question<\/span>([^<]+\?)<\/td>/)[1];
+    const guide = read(new URL('README.md', root));
+    const exampleLine = guide.split('\n').find(line => line.startsWith(`| [${name}](docs/references.md#${id})`));
+    assert.ok(exampleLine?.includes(question), `Missing or inconsistent ${name} question in README`);
   }
 });
